@@ -8,9 +8,10 @@ from typing import Annotated
 
 from fastapi import FastAPI, BackgroundTasks, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
-from common import RUNS_DIR, INPUT_FILE, REPORT_FILE, DECK_FILE
+from common import BASE_DIR, RUNS_DIR, INPUT_FILE, REPORT_FILE, DECK_FILE
 from pipeline import run_pipeline
 
 STATUS_FILE = "status.json"
@@ -93,3 +94,5 @@ async def get_deck(run_id: str):
     if not path.exists():
         raise HTTPException(404, "Deck not ready.")
     return FileResponse(path, filename="deck.pptx", media_type=PPTX_TYPE)
+
+app.mount("/", StaticFiles(directory=BASE_DIR / "static", html=True), name="static")
