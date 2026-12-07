@@ -1,0 +1,554 @@
+{
+  "profiles": [
+    {
+      "product_name": "Comvita (Indonesia) – UMF 5+/10+/15+/20+ Manuka Honey (jar)",
+      "role": "client",
+      "location": {
+        "reasoning": "Produk dijual dan dikomunikasikan khusus untuk pasar Indonesia melalui akun Instagram lokal (@comvita.id) serta retailer/marketplace Indonesia (mis. Tokopedia). Ini mengindikasikan fokus pada konsumen di Indonesia (urban–suburban, lewat kanal e-commerce).",
+        "value": "Indonesia (urban & suburban, via marketplace/Instagram)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“👇 Click to shop”"
+          },
+          {
+            "value": "https://www.tokopedia.com/find/comvita-honey",
+            "snippet": "“Jual Comvita Honey Terdekat - Harga Murah…”"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "Harga di katalog resmi Comvita untuk UMF 5+ mulai dari $23.99 dan UMF 10+/15+/20+ naik ke $34.99/$56.99/$129.99; ini jauh lebih tinggi dibanding merek madu lokal kompetitor (puluhan ribu rupiah).",
+        "value": "Premium",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 5+ Mānuka Honey … From $23.99”"
+          },
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 20+ Mānuka Honey … $129.99”"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "Dengan positioning UMF/MGO (grade/potency system) dan harga premium, targetnya kemungkinan konsumen berdaya beli menengah-atas yang bersedia membayar diferensiasi kualitas/keaslian.",
+        "value": "Menengah-atas (inferred from premium pricing)",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "Ada sinyal komunikasi khusus untuk anak pada lini Comvita Kids (contoh usia “4 tahun ke atas”, “3 tahun ke atas” dalam konten Instagram), walau produk detail yang diberikan adalah Manuka honey jar UMF level tinggi.",
+          "value": "Orang tua/pengasuh anak (± usia 3–12 sebagai target anak)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“Si Kecil… untuk anak usia 4 tahun ke atas… Soothing Pops… untuk anak usia 3 tahun ke atas.”"
+            }
+          ]
+        },
+        {
+          "reasoning": "Manuka honey UMF umumnya juga dikonsumsi sebagai produk kesehatan keluarga; namun bukti usia untuk jar UMF tidak spesifik dalam profil yang diberikan.",
+          "value": "Keluarga/umum dewasa (usia bervariasi; usia spesifik tidak terkonfirmasi)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://comvita.com/collections/all",
+              "snippet": "“Shop All”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "Klaim utama menekankan “UMF™ level guaranteed” dengan MGO yang ditampilkan (UMF 15+ MGO 514+, dst.), yang biasanya menjadi kebutuhan pelanggan: kepastian potensi/keaslian dan produk yang terstandar untuk tujuan kesehatan (imunitas/wellness).",
+          "value": "Kepastian potensi & keaslian (UMF/MGO terukur) untuk kebutuhan imunitas/wellness",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“Madu Manuka Asli Itu UMF LEVEL GUARANTEED”"
+            },
+            {
+              "value": "https://comvita.com/collections/all",
+              "snippet": "“UMF 15+   MGO 514+”"
+            }
+          ]
+        },
+        {
+          "reasoning": "Klaim regulasi/standar (“BPOM Certified & HALAL”) menyasar pain point kepatuhan & keamanan produk.",
+          "value": "Rasa aman: kepatuhan regulasi (BPOM) & halal",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“✨BPOM Certified & HALAL”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "Kanal sosial menampilkan CTA langsung “Click to shop”, dan klaim kualitas terstandar (UMF level, BPOM/Halal) mendorong pembelian saat konsumen mempertimbangkan produk kesehatan premium.",
+          "value": "Pertimbangan membeli produk kesehatan premium untuk imunitas/kepercayaan kualitas; dipicu oleh konten Instagram/CTA",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“👇 Click to shop”"
+            },
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“Madu Manuka Asli Itu UMF LEVEL GUARANTEED”"
+            }
+          ]
+        },
+        {
+          "reasoning": "Ada PR/press release yang mengangkat pengakuan/awards pada lini Comvita Kids; ini bisa memicu pembelian saat orang tua mencari produk keluarga yang “diakui”.",
+          "value": "Orang tua mencari produk keluarga yang mendapat pengakuan/award (mis. Comvita Kids)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.prnewswire.com/news-releases/comvita-takes-home-top-awards-for-its-new-umf-manuka-honey-kids-line-300954563.html",
+              "snippet": "“Best Family Health & Safety Products of 2019”"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "Akun Instagram resmi Indonesia digunakan sebagai saluran utama, termasuk CTA belanja, sehingga audiens kemungkinan menemukan dan menelusuri produk lewat Instagram sebelum membeli di marketplace/tautan toko.",
+          "value": "Instagram (konten edukasi & CTA belanja) → beli via link/marketplace",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“Comvita Indonesia (@comvita.id)”"
+            },
+            {
+              "value": "https://www.instagram.com/comvita.id?hl=en",
+              "snippet": "“👇 Click to shop”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "Best Honey (competitor) – madu multiflora/hutan liar + produk turunan",
+      "role": "competitor",
+      "location": {
+        "reasoning": "Terlihat dijual melalui e-commerce (Tokopedia/Shopee) dan dipromosikan lewat Instagram akun official; ini tipikal konsumen Indonesia perkotaan yang belanja online.",
+        "value": "Indonesia (urban/suburban via e-commerce & Instagram)",
+        "basis": "inference",
+        "evidence": []
+      },
+      "price_tier": {
+        "reasoning": "Harga yang muncul di Tokopedia/Shopee/Instagram sekitar Rp20.000–Rp90.000 (contoh 350g Rp42.000; 1kg Rp79.900; posting Rp90.000). Jauh lebih rendah dari Comvita UMF premium.",
+        "value": "Affordable–mid (low-to-mid)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.google.com/search?q=Best+Honey+Tokopedia+madu+multiflora+350+g",
+            "snippet": "“Rp42.000”"
+          },
+          {
+            "value": "https://www.google.com/search?q=Best+Honey+Madu+Multiflora+1kg+Tokopedia",
+            "snippet": "“Rp79.900”"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "Dengan harga rendah-menengah, targetnya cenderung konsumen menengah dan lebih luas (lebih price-sensitive) dibanding Comvita.",
+        "value": "Menengah (price-sensitive)",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "Konten/claime mention menyasar “balita/anak-anak hingga lansia” (disebut di reel).",
+          "value": "Rentang luas: balita–lansia (keluarga besar)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/C4pK62frnZV",
+              "snippet": "“Sangat cocok untuk Balita, Anak-anak, Dewasa hingga Lansia”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "Klaim “100% Natural, Halal & BPOM” dan framing “Your Daily Wellness Support System” menunjukkan kebutuhan: produk halal/BPOM dan dukungan kesehatan harian (imunitas/day-to-day wellness) dengan harga terjangkau.",
+          "value": "Dukungan wellness harian dengan jaminan halal & BPOM",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "“Your Daily Wellness Support System… 100% Natural, Halal & BPOM”"
+            },
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "“madu hutan liar dan madu multiflora”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "Harga yang jelas di posting dan ketersediaan di e-commerce mendorong pembelian impulsif/berulang untuk konsumsi harian keluarga; ulasan menyinggung “cocok konsumsi harian”.",
+          "value": "Pembelian berulang untuk konsumsi harian keluarga (dipicu promo/availability e-commerce)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Best+honey+madu+multiflora+350gr+review+Indonesia",
+              "snippet": "“cocok konsumsi harian”"
+            },
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Price: 90.000"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "Instagram akun official memuat klaim, packaging benefit (botol kaca anti bocor, kedap udara), dan promosi yang mengarahkan ke pembelian online.",
+          "value": "Instagram (konten manfaat & kemasan) + marketplace (Tokopedia/Shopee)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "“Kemasan botol kaca premium anti bocor dan kedap udara”"
+            },
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "bisa kalian dapatkan juga melalui e-commerce Best Honey Official Store"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "Nutrifarm (competitor) – cuka apel/sari lemon/chia seed/olive oil/madu (health lifestyle)",
+      "role": "competitor",
+      "location": {
+        "reasoning": "Komunikasi dilakukan oleh akun Instagram resmi Indonesia dan penjualan muncul di marketplace (Tokopedia/Lazada), sehingga audiens terutama konsumen Indonesia yang mencari produk gaya hidup sehat secara online.",
+        "value": "Indonesia (via marketplace & social media)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+            "snippet": "“Nutrifarm Official (@nutrifarmofficial)”"
+          },
+          {
+            "value": "https://www.tokopedia.com/nutrifarmofficial",
+            "snippet": "“4.9 (679,7 rb) • 9 jt terjual”"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "Contoh harga paket/produk di Instagram dan marketplace berada di kisaran ~Rp57.000–Rp85.000 untuk ukuran besar/pack (mis. olive oil 500ml Rp60.000; paket 3 in 1 Rp79.000). Jauh di bawah Comvita premium.",
+        "value": "Affordable (low-to-mid)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+            "snippet": "“Paket 3 in 1 … hanya Rp79.000!”"
+          },
+          {
+            "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+            "snippet": "“Nutrifarm Extra Virgin Olive Oil 500ml hanya Rp60.000!”"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "Harga affordable membuatnya lebih cocok untuk konsumen menengah/menengah-bawah dibanding pembeli premium seperti Comvita.",
+        "value": "Menengah (cenderung price-accessible)",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "Tidak ada rentang usia spesifik dalam profil Nutrifarm; namun posisi “gaya hidup sehat” dan framing “keluarga Indonesia” menandakan target dewasa/keluarga.",
+          "value": "Dewasa & kepala keluarga (usia tidak spesifik)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "“keluarga Indonesia”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "Klaim “Halal & BPOM” dan narasi “produk berbahan alami” menunjukkan pain point keamanan/kepatuhan serta kebutuhan praktik kesehatan sehari-hari (gaya hidup sehat).",
+          "value": "Produk berbahan alami yang aman/tersertifikasi (Halal & BPOM) untuk rutinitas kesehatan keluarga",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "“Halal & BPOM”"
+            },
+            {
+              "value": "https://nutrifarmgroup.com",
+              "snippet": "“Sejak awal, kami berkomitmen menghadirkan produk berbahan alami”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "Ada peringatan untuk membeli via toko resmi (“hindari akun/toko palsu”)—memicu pembelian lewat kanal resmi saat konsumen khawatir produk palsu. Promo flash live juga bisa memicu pembelian.",
+          "value": "Ketika butuh produk lifestyle sehat dan ingin jaminan toko resmi/asli; serta saat promo flash live",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "“pastikan Anda hanya melakukan transaksi melalui toko resmi Nutrifarm.”"
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "“Paket 3 in 1 … hanya Rp79.000!”"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "Saluran utama: Instagram (edukasi/promo/peringatan toko palsu) dan TikTok, plus pembelian marketplace (Tokopedia/Lazada).",
+          "value": "Instagram/TikTok untuk awareness & edukasi → beli via Tokopedia/Lazada",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "“🚨 HATI-HATI TOKO PALSU…”"
+            },
+            {
+              "value": "https://www.tiktok.com/@nutrifarm.official/video/7463770238895541510",
+              "snippet": "TOP SOCIAL MEDIA SENTIMENT AWARD 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "Madurasa (competitor) – madu murni/sachet, positioning keluarga & konsumsi harian",
+      "role": "competitor",
+      "location": {
+        "reasoning": "Madurasa diposisikan untuk “keluarga Indonesia” dan dijual di retail/apotek online (contoh Watsons, Medicastore). Ini menunjukkan target luas di Indonesia termasuk konsumen yang belanja di retail modern/apotek online.",
+        "value": "Indonesia (nasional; retail/apotek online)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.madurasa.co.id/",
+            "snippet": "“Dipercaya lebih dari 40 tahun oleh keluarga Indonesia”"
+          },
+          {
+            "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+            "snippet": "BPOM: MD 866611012220"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "Harga contoh sekitar Rp19.900–Rp21.100 untuk produk 150g (lebih murah dari Comvita dan sebanding/lebih rendah dari Best Honey/Nutrifarm pada beberapa ukuran).",
+        "value": "Affordable (low)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://medicastore.com/produk/Herbal/4087/madurasa-murni-botol-pet-150-gr",
+            "snippet": "“Rp 19.900,00”"
+          },
+          {
+            "value": "https://www.madurasa.co.id/",
+            "snippet": "“Madu sangat baik diminum setiap hari … 1-2 sendok makan”"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "Harga rendah dan framing “pilihan madu” membuatnya cocok untuk konsumen menengah-bawah hingga menengah yang ingin madu untuk rutinitas harian.",
+        "value": "Menengah-bawah hingga menengah",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "Klaim konsumsi harian “setiap hari dalam jumlah wajar” dan positioning active lifestyle; namun usia spesifik tidak dicantumkan langsung.",
+          "value": "Dewasa & keluarga (usia tidak spesifik)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "“Madu sangat baik diminum setiap hari dalam jumlah wajar (1-2 sendok makan)”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "Kebutuhan utama: kepastian legalitas (BPOM & Halal tertera di retailer) dan manfaat konsumsi harian (diminum setiap hari).",
+          "value": "Madu harian yang legal/halal (BPOM & Halal) untuk dukungan kesehatan",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "“BPOM: MD 866611012220”"
+            },
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "“Sertifikasi Halal: ID00410008270940823”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "Trigger yang kuat: reputasi “dipercaya lebih dari 40 tahun” dan instruksi konsumsi harian memudahkan keputusan beli untuk rutinitas.",
+          "value": "Mencari madu untuk rutinitas harian/keluarga; dipicu oleh klaim kepercayaan & pemakaian harian",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "“Dipercaya lebih dari 40 tahun oleh keluarga Indonesia”"
+            },
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "“Madu sangat baik diminum setiap hari…”"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "Channel yang tampak kuat pada profil: retail/brand pages (Watsons/Medicastore) dan Instagram untuk campaign “100% MADU MURNI”.",
+          "value": "Retail/apotek online + Instagram brand awareness",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "Madurasa Original … 20g X 12'S"
+            },
+            {
+              "value": "https://www.instagram.com/madurasa_official?hl=en",
+              "snippet": "“100% MADU MURNI”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "Madu TJ (competitor) – madu murni dengan klaim “standard farmasi”, POM/Halal/SNI",
+      "role": "competitor",
+      "location": {
+        "reasoning": "Produk dijual luas melalui apotek online & marketplace (AloDokter/AloShop, K24Klik, Blibli, dll) dan didukung klaim legal/regulasi; ini menunjukkan target nasional di Indonesia.",
+        "value": "Indonesia (nasional; apotek online & marketplace)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.alodokter.com/aloshop/products/madu-murni-tj-150-gr/61b37f07b5a5e2062d979aa8",
+            "snippet": "“Rp39.748 Per BOTOL”"
+          },
+          {
+            "value": "https://ultrasakti.com/madu-tj",
+            "snippet": "Halaman produk Madu TJ"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "Contoh harga sekitar Rp20.400–Rp39.748 untuk 150g (lebih rendah dari Comvita premium).",
+        "value": "Affordable (low-to-mid)",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.alodokter.com/aloshop/products/madu-murni-tj-150-gr/61b37f07b5a5e2062d979aa8",
+            "snippet": "“Rp39.748 Per BOTOL”"
+          },
+          {
+            "value": "https://www.mandjur.co.id/products/madu-tj-kurma-150-gr",
+            "snippet": "“Original price Rp 20.400,00”"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "Dengan harga rendah-menengah dan penjualan via apotek online, targetnya umumnya konsumen menengah dan price-conscious dibanding pembeli premium Comvita.",
+        "value": "Menengah (price-conscious)",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "Tidak ada rentang usia spesifik dalam profil, namun klaim manfaat “menjaga kesehatan, stamina, dan daya tahan tubuh” dan saran penggunaan umum untuk keluarga mengarah ke dewasa/keluarga.",
+          "value": "Keluarga/dewasa (usia tidak spesifik)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“dapat membantu menjaga kesehatan, stamina, dan daya tahan tubuh.”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "Poin diferensiasi utama: klaim regulasi & standar (Badan POM terdaftar, Halal MUI, lulus uji SNI) serta framing “standard farmasi” dan higienis. Ini menargetkan pain point keaslian/keamanan/legitimasi produk.",
+          "value": "Kepercayaan legalitas & keaslian (Badan POM, Halal MUI, SNI) untuk kesehatan/stamina",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“terdaftar di Badan POM, … sertifikasi Halal dari MUI, dan telah lulus uji … (SNI)”"
+            },
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“standard farmasi”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "Trigger terlihat dari positioning “madu yang standar farmasi” dan akses mudah via apotek online/marketplace; juga adanya keluhan keraguan “murni” pada beberapa ulasan bisa membuat konsumen terdorong oleh klaim legal untuk mengurangi risiko.",
+          "value": "Mencari madu ‘terpercaya’ dengan legitimasi (POM/Halal/SNI) melalui apotek online/marketplace",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“terdaftar di Badan POM … lulus uji SNI”"
+            },
+            {
+              "value": "https://www.google.com/search?q=%22Madu+TJ%22+%22campurannya%22+review",
+              "snippet": "“terasa banget campurannya.”"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "Channel yang terbukti dalam profil: halaman produk brand (ultrasakti.com) dan penjualan melalui apotek online (AloDokter) serta marketplace; Instagram juga ada untuk akun pendukung tetapi tidak sedetail profil lainnya.",
+          "value": "Apotek online/marketplace + website brand (untuk legitimasi)",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“## MADU TJ”"
+            },
+            {
+              "value": "https://www.alodokter.com/aloshop/products/madu-murni-tj-150-gr/61b37f07b5a5e2062d979aa8",
+              "snippet": "“Rp39.748 Per BOTOL”"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "information_gaps": [
+    "Untuk Comvita (Indonesia), profil harga yang tersedia di detail yang diberikan tidak menyebut ukuran/format jar UMF dalam Rupiah (hanya ada ‘From $…’ di situs global dan contoh harga Tokopedia yang tidak ditautkan ke varian UMF jar yang sama).",
+    "Untuk beberapa kompetitor (khususnya Best Honey/Nutrifarm/Madu TJ), profil tidak memberikan usia demografis spesifik atau gender utama; hanya ada indikasi rentang keluarga/anak/dewasa dari konten.",
+    "Tidak ada data kuantitatif demografi (pendapatan rumah tangga, pendidikan, wilayah kota vs non-kota) yang berasal dari profil; inferensi hanya berdasarkan tingkat harga & kanal.",
+    "Tidak ada ulasan pelanggan Comvita (Indonesia) yang dipakai sebagai sinyal segmentasi rasa/benefit; profil customer_praise/complaints untuk Comvita kosong."
+  ]
+}

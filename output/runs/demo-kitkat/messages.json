@@ -1,0 +1,108 @@
+{
+  "messages": [
+    {
+      "reasoning": "針對追求「口感滿足、脆脆有感」的日常零食族。KitKat 的核心差異是「巧克力口感更香濃、搭配酥脆威化餅」，而競品多走花生/焦糖/牛軋糖或糖衣趣味路線。用短句把“脆+香濃”的吃感講清楚，讓人下秒想找一包。",
+      "target_segment": "想要即時、好吃的甜點/零食口感滿足（脆+香濃）",
+      "competitor_comparison": "相較 Snickers 主打花生、焦糖、牛軋糖並以牛奶巧克力包覆（更偏飽足與鹹甜），KitKat 更著重“脆威化+香濃巧克力”的口感體驗；相較 M&M’s 以糖衣小塊與趣味共享氛圍為主，KitKat 的訴求點在“酥脆咔滋”與巧克力香濃。",
+      "differentiator": "巧克力口感更香濃，搭配酥脆威化餅（脆口與香濃口感取勝）",
+      "evidence": [
+        {
+          "value": "https://www.nestleprofessional.tw/kitkat",
+          "snippet": "採用雀巢可可計畫所生產的優質可可豆製作出的巧克力口感更香濃、搭配酥脆威化餅"
+        }
+      ],
+      "key_message": "脆脆威化配香濃巧克力。想吃甜又想要有口感，就選 KitKat。",
+      "claim_safety": "verifiable",
+      "claim_safety_note": "“更香濃、搭配酥脆威化餅”的表述有官方來源支撐。",
+      "taglines": [
+        {
+          "reasoning": "用雙關的日常語感（脆/咔滋）強化口感記憶點，適合口感導向族群。",
+          "text": "脆得剛剛好，香濃也到位",
+          "meaning_en": "Crispy just right, rich flavor too."
+        },
+        {
+          "reasoning": "強調“威化餅+巧克力”的配對感，讓人快速理解差異。",
+          "text": "威化咔滋，巧克力更香濃",
+          "meaning_en": "Wafer crunch, chocolate tastes richer."
+        },
+        {
+          "reasoning": "用“想吃就現在”貼合便利零食的即時需求（不宣稱能量數據）。",
+          "text": "一口咬下就懂：脆香",
+          "meaning_en": "One bite and you get it: crispy + fragrant."
+        }
+      ]
+    },
+    {
+      "reasoning": "針對關注來源與永續的人。KitKat 有明確的可可來源主張（雀巢可可亞計畫），可用“可可來自計畫、支持農生活改善”把價值感講得具體。競品的資料未提供同等可可永續來源主張，因此差異明確。",
+      "target_segment": "想吃甜點也想做得更安心/有價值（關注來源與永續）",
+      "competitor_comparison": "Snickers 與 M&M’s 的提供資料主要是口味/情境定位，未見同等“可可來源計畫、改善農生活條件”的可核對描述；KitKat 的差異在於可追溯的來源主張。",
+      "differentiator": "可可來源經「雀巢可可亞計畫」取得，致力可可永續發展並改善可可農生活條件",
+      "evidence": [
+        {
+          "value": "https://www.nestleprofessional.tw/kitkat",
+          "snippet": "可可來源經「雀巢可可亞計畫」取得，本計畫致力於可可永續發展並改善可可農生活條件"
+        }
+      ],
+      "key_message": "可可來源有計畫。吃 KitKat，不只是香甜，還更有安心感。",
+      "claim_safety": "verifiable",
+      "claim_safety_note": "“雀巢可可亞計畫”與“致力於永續發展並改善可可農生活條件”的內容有官方來源支撐。",
+      "taglines": [
+        {
+          "reasoning": "把“有計畫”變成一句好記的價值結論，適合想要理性安心的族群。",
+          "text": "可可有來源，甜點更安心",
+          "meaning_en": "Chocolate has a sourcing plan; dessert feels safer."
+        },
+        {
+          "reasoning": "強化“改善農生活條件”的具體性，讓永續不是口號。",
+          "text": "支持可可農，甜也更有意義",
+          "meaning_en": "Support cocoa farmers—sweet with meaning."
+        },
+        {
+          "reasoning": "延續“計畫”概念，口吻溫和不說教。",
+          "text": "每一口，都來自可可亞計畫",
+          "meaning_en": "Every bite comes from a cocoa program."
+        }
+      ]
+    },
+    {
+      "reasoning": "針對愛新口味、愛收藏/話題的人（限量、季節限定、聯名）。KitKat 在台灣有“巧克力圖鑑”機制，收錄經典款與多款季節/區域限定與聯名（如 Lotus Biscoff），且有明確限量販售節奏。競品的提供資料未呈現同等“在地圖鑑+多款限量/聯名”結構化陳列差異。",
+      "target_segment": "想嘗新口味/限量話題（收藏或分享動機）",
+      "competitor_comparison": "相較 Snickers 的資料重點在“餓的時候”與情境活動，未見同等“巧克力圖鑑收錄多款限量新品”的系統化口味策略；相較 M&M’s 強調趣味與一起玩，資料未顯示同等“季節/區域限定+聯名”的密集新品節奏。",
+      "differentiator": "季節限定/區域限定/聯名多款口味（巧克力圖鑑收錄，並有限量販售節奏）",
+      "evidence": [
+        {
+          "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+          "snippet": "雀巢 KitKat 巧克力圖鑑收錄多款限量發售新作，其中「季節限定版」收錄 2 款全新巧克力"
+        },
+        {
+          "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+          "snippet": "由 KitKat 巧克力與比利時品牌 Lotus Biscoff 合作的聯名口味"
+        },
+        {
+          "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+          "snippet": "即日起於全台指定通路限量販售季節限定新品"
+        }
+      ],
+      "key_message": "不是只有一款口味。KitKat 會一直推新口味、還有聯名限定，拿到就賺到話題。",
+      "claim_safety": "verifiable",
+      "claim_safety_note": "“巧克力圖鑑收錄多款限量新作、季節限定全新巧克力、Lotus Biscoff 聯名、限量販售”等描述有官方新聞稿來源支撐。",
+      "taglines": [
+        {
+          "reasoning": "直接命中“圖鑑/收集”心態，短句好貼文。",
+          "text": "收一套，換一口新口味",
+          "meaning_en": "Collect a set, switch to a new flavor bite."
+        },
+        {
+          "reasoning": "強調聯名限定的話題性，不需要額外證據數字。",
+          "text": "聯名限定，才夠潮",
+          "meaning_en": "Limited collab—now that’s really cool."
+        },
+        {
+          "reasoning": "用“限量”觸發行動，但不加不實時間承諾。",
+          "text": "限量開吃，跟話題同頻",
+          "meaning_en": "Limited—eat now and stay on the trend."
+        }
+      ]
+    }
+  ]
+}

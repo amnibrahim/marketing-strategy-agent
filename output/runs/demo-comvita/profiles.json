@@ -1,0 +1,1365 @@
+{
+  "client": {
+    "name": "Comvita (Indonesia)",
+    "product_details": [
+      {
+        "value": "UMF 5+ Manuka Honey (jar) with UMF™ 5+ grade and MGO 83+ indicated on the product listing",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 5+ Mānuka Honey” … “From $23.99” … “UMF 5+   MGO 83+”"
+          }
+        ]
+      },
+      {
+        "value": "UMF 10+ Manuka Honey (jar) with UMF™ 10+ grade and MGO 263+ indicated on the product listing",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 10+ Mānuka Honey” … “From $34.99” … “UMF 10+   MGO 263+”"
+          }
+        ]
+      },
+      {
+        "value": "UMF 15+ Manuka Honey (jar) with UMF™ 15+ grade and MGO 514+ indicated on the product listing",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 15+ Mānuka Honey” … “From $56.99” … “UMF 15+   MGO 514+”"
+          }
+        ]
+      },
+      {
+        "value": "UMF 20+ Manuka Honey (jar) with UMF™ 20+ grade and MGO 829+ indicated on the product listing",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 20+ Mānuka Honey” … “$129.99” … “UMF 20+   MGO 829+”"
+          }
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "variant": "UMF 5+ Mānuka Honey (jar)",
+        "size": null,
+        "price": "From $23.99",
+        "channel": "Comvita official site",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 5+ Mānuka Honey” … “Regular price  From $23.99”"
+          }
+        ]
+      },
+      {
+        "variant": "UMF 10+ Mānuka Honey (jar)",
+        "size": null,
+        "price": "From $34.99",
+        "channel": "Comvita official site",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 10+ Mānuka Honey” … “Regular price  From $34.99”"
+          }
+        ]
+      },
+      {
+        "variant": "UMF 20+ Mānuka Honey (jar)",
+        "size": null,
+        "price": "$129.99",
+        "channel": "Comvita official site",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 20+ Mānuka Honey” … “Regular price  $129.99”"
+          }
+        ]
+      },
+      {
+        "variant": null,
+        "size": null,
+        "price": "Rp751.060",
+        "channel": "Tokopedia (search results page showing Comvita items)",
+        "evidence": [
+          {
+            "value": "https://www.tokopedia.com/find/comvita-honey",
+            "snippet": "“Rp751.060” … “Comvita Kids Yummy Honey 250gr”"
+          }
+        ]
+      },
+      {
+        "variant": null,
+        "size": null,
+        "price": "Rp1.221.060",
+        "channel": "Tokopedia (search results page showing Comvita items)",
+        "evidence": [
+          {
+            "value": "https://www.tokopedia.com/find/comvita-honey",
+            "snippet": "“Rp1.221.060” … “Comvita UMF 15+ 250g”"
+          }
+        ]
+      }
+    ],
+    "key_attributes": [
+      {
+        "name": "Grade / potency system shown",
+        "value": "UMF™ levels (e.g., UMF 5+, 10+, 15+, 20+) with corresponding MGO values shown",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“UMF 15+   MGO 514+”"
+          }
+        ]
+      },
+      {
+        "name": "Product type shown on official catalog",
+        "value": "Manuka honey jars and additional formats (e.g., drops, squeeze, propolis/olive leaf items) listed under “Shop All”",
+        "evidence": [
+          {
+            "value": "https://comvita.com/collections/all",
+            "snippet": "“Shop All”"
+          }
+        ]
+      }
+    ],
+    "where_sold": {
+      "value": "Comvita global site (collection catalog); Indonesia appears to use retailer listings on Tokopedia and an official Instagram account directing users to shop",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“Shop All”"
+        },
+        {
+          "value": "https://www.instagram.com/comvita.id?hl=en",
+          "snippet": "“👇 Click to shop”"
+        },
+        {
+          "value": "https://www.tokopedia.com/find/comvita-honey",
+          "snippet": "“Jual Comvita Honey Terdekat - Harga Murah…”"
+        }
+      ]
+    },
+    "brand_claims": [
+      {
+        "value": "Instagram (Indonesia): claims “Madu Manuka Asli Itu UMF LEVEL GUARANTEED” and “BPOM Certified & HALAL”",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“Madu Manuka Asli Itu UMF LEVEL GUARANTEED”"
+          },
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“✨BPOM Certified & HALAL”"
+          }
+        ]
+      },
+      {
+        "value": "PR Newswire (brand/press release): Comvita Kids described as “powered by New Zealand's #1 UMF Manuka Honey”",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.prnewswire.com/news-releases/comvita-takes-home-top-awards-for-its-new-umf-manuka-honey-kids-line-300954563.html",
+            "snippet": "“powered by New Zealand's #1 UMF Manuka Honey.”"
+          }
+        ]
+      }
+    ],
+    "customer_praise": [],
+    "customer_complaints": [],
+    "audience_signals": [
+      {
+        "value": "Indonesian social content targets parents/mothers and children for Kids products (mentions ages and “Si Kecil”)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“Semua… untuk anak usia 4 tahun ke atas… Soothing Pops… untuk anak usia 3 tahun ke atas.”"
+          }
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "value": "Official Instagram account for Indonesia: @comvita.id",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“Comvita Indonesia (@comvita.id)”"
+          }
+        ]
+      },
+      {
+        "value": "Instagram content includes a direct “Click to shop” call-to-action",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/comvita.id?hl=en",
+            "snippet": "“👇 Click to shop”"
+          }
+        ]
+      },
+      {
+        "value": "Press/PR channel: PR Newswire release about Comvita Kids awards",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.prnewswire.com/news-releases/comvita-takes-home-top-awards-for-its-new-umf-manuka-honey-kids-line-300954563.html",
+            "snippet": "“Comvita Kids Officially Recognized as one of the Safest Health and Immunity Products…”"
+          }
+        ]
+      }
+    ],
+    "reputation": [
+      {
+        "value": "Awards/recognition (press release): Comvita Kids named “Best Family Health & Safety Products of 2019” and “Immunity Essential”",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.prnewswire.com/news-releases/comvita-takes-home-top-awards-for-its-new-umf-manuka-honey-kids-line-300954563.html",
+            "snippet": "“Chosen as one of the ‘Best Family Health & Safety Products of 2019’ … and an ‘Immunity Essential’”"
+          }
+        ]
+      },
+      {
+        "value": "Company background (press release): Founded in 1974 (not an Indonesian-specific page, but used as brand background)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.prnewswire.com/news-releases/comvita-takes-home-top-awards-for-its-new-umf-manuka-honey-kids-line-300954563.html",
+            "snippet": "“Founded in 1974”"
+          }
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Best Honey",
+      "product_details": [
+        {
+          "value": "Produk kategori: madu (Madu Multiflora/Madu Hutan Liar) serta produk turunan minuman herbal seperti sari lemon, cuka apel, matcha, dan lainnya",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://besthoneyofficial.com",
+              "snippet": null
+            }
+          ]
+        },
+        {
+          "value": "Kemasan: botol kaca premium (anti bocor dan kedap udara)",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Kemasan botol kaca premium anti bocor dan kedap udara"
+            }
+          ]
+        },
+        {
+          "value": "Brand claims pengujian Standar SNI dan pengujian laboratorium Sucofindo (disebut pada konten influencer/akun posting)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/C4pK62frnZV",
+              "snippet": "Besthoney telah memenuhi Standart SNI dengan pengujian di Laboratorium Sucofindo."
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": null,
+          "size": "350 g",
+          "price": "Rp42.000",
+          "channel": "Tokopedia (hasil ringkasan pencarian)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Best+Honey+Tokopedia+madu+multiflora+350+g",
+              "snippet": "Best Honey - Madu Asli 100% - Madu Murni - Madu Multiflora Original 350gr. Rp42.000"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "1 kg",
+          "price": "Rp79.900",
+          "channel": "Tokopedia (hasil ringkasan pencarian)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Best+Honey+Madu+Multiflora+1kg+Tokopedia",
+              "snippet": "Best Honey - Madu Asli Madu Multiflora Original - 1kg. Rp79.900."
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": null,
+          "price": "Rp90.000",
+          "channel": "Instagram (harga yang ditulis pada posting)",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Price: 90.000"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "350 g",
+          "price": "Rp43.000",
+          "channel": "Shopee (hasil ringkasan pencarian)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Besthoney+madu+multiflora+350gr+review+Indonesia",
+              "snippet": "Besthoney - Madu Asli Madu Multiflora Original - 350gr. Rp43.000."
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "Jenis produk utama",
+          "value": "Madu (multiflora dan madu hutan liar)",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "madu hutan liar dan madu multiflora"
+            }
+          ]
+        },
+        {
+          "name": "Material kemasan",
+          "value": "Botol kaca premium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Kemasan botol kaca premium"
+            }
+          ]
+        },
+        {
+          "name": "Klaim kemasan",
+          "value": "Anti bocor dan kedap udara",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "anti bocor dan kedap udara"
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "Website: https://besthoneyofficial.com; juga disebut tersedia via e-commerce/Official Store (mis. Shopee dan Tokopedia)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+            "snippet": "bisa kalian dapatkan juga melalui e-commerce Best Honey Official Store"
+          },
+          {
+            "value": "https://besthoneyofficial.com",
+            "snippet": null
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "Your Daily Wellness Support System; “Madu Multiflora #1 se E-Commerce”; 100% Natural, Halal & BPOM",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Your Daily Wellness Support System 🤍\nMadu Multiflora #1 se E-Commerce \n100% Natural, Halal & BPOM"
+            }
+          ]
+        },
+        {
+          "value": "Botol kaca premium anti bocor dan kedap udara",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Kemasan botol kaca premium anti bocor dan kedap udara"
+            }
+          ]
+        },
+        {
+          "value": "Dipenuhi Standar SNI dengan pengujian di Laboratorium Sucofindo (disebut pada reel akun yang memuat klaim produk)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/C4pK62frnZV",
+              "snippet": "Besthoney telah memenuhi Standart SNI dengan pengujian di Laboratorium Sucofindo."
+            }
+          ]
+        }
+      ],
+      "customer_praise": [
+        {
+          "value": "Ulasan positif: packing rapi, pengiriman cepat, produk ok dan sesuai; sebagian menyebut “produk original”/“madu asli” dan cocok konsumsi harian",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Best+honey+madu+multiflora+350gr+review+Indonesia",
+              "snippet": "Packing rapih produk ok dan pengiriman cepat"
+            },
+            {
+              "value": "https://www.google.com/search?q=Best+honey+madu+multiflora+350gr+review+Indonesia",
+              "snippet": "Produk original dan sesuai"
+            },
+            {
+              "value": "https://www.google.com/search?q=Best+honey+madu+multiflora+350gr+review+Indonesia",
+              "snippet": "Semoga madu nya asli krn bingung jg sama madu palsu sama yg asli"
+            }
+          ]
+        }
+      ],
+      "customer_complaints": [],
+      "audience_signals": [
+        {
+          "value": "Konten/penyebutan target: untuk balita/anak-anak hingga lansia (disebut pada konten reel)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/C4pK62frnZV",
+              "snippet": "Sangat cocok untuk Balita, Anak-anak, Dewasa hingga Lansia"
+            }
+          ]
+        },
+        {
+          "value": "Konten promosi diarahkan ke pembelian online/e-commerce dan pemakaian sehari-hari untuk keluarga",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/C4pK62frnZV",
+              "snippet": "Cocok dikonsumsi harian untuk menjaga daya tahan tubuh"
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "Instagram: @besthoneyofficial (akun official)",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/besthoneyofficial?hl=en",
+              "snippet": "Kemasan botol kaca premium anti bocor dan kedap udara"
+            }
+          ]
+        },
+        {
+          "value": "Threads/Instagram repost terkait kemasan botol kaca dan harga pada posting",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@besthoneyofficial/post/Deqz3oxjb0g/video-new-packaging-more-premium-strong-and-elegant-kemasan-botol-kaca-premium-anti",
+              "snippet": "Kemasan botol kaca premium anti bocor dan kedap udara"
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "Tidak ditemukan sumber berita/press/award/controversy yang jelas dalam penelusuran ini",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://besthoneyofficial.com",
+              "snippet": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nutrifarm",
+      "product_details": [
+        {
+          "value": "Produk pangan untuk mendukung gaya hidup sehat; Nutrifarm menyebut produknya meliputi kategori seperti cuka apel, sari lemon, chia seed, madu, olive oil, dan produk pangan/perawatan lain.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://nutrifarmgroup.com",
+              "snippet": "\"Produk kami meliputi:\""
+            },
+            {
+              "value": "https://nutrifarmgroup.com",
+              "snippet": "\"Produk Nutrifarm tersedia secara online di marketplace berikut.\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Sejak awal, kami berkomitmen menghadirkan produk berbahan alami\""
+            }
+          ]
+        },
+        {
+          "value": "Klaim kepatuhan regulasi/sertifikasi pada akun resmi: Halal & BPOM.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Halal & BPOM\""
+            }
+          ]
+        },
+        {
+          "value": "Klaim di akun resmi: peringatan agar hanya transaksi melalui toko/kanal resmi untuk menghindari akun/toko palsu.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Kami menemukan adanya akun dan toko yang mengatasnamakan Nutrifarm tanpa izin.\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"pastikan Anda hanya melakukan transaksi melalui toko resmi Nutrifarm.\""
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": "Paket 3 in 1 (Cuka Apel 500ml + Sari Lemon 500ml + Chia Seed 70g)",
+          "size": null,
+          "price": "Rp79.000",
+          "channel": "Instagram (promo Flash Live)",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Paket 3 in 1 (Cuka Apel 500ml + Sari Lemon 500ml + Chia Seed 70g) hanya Rp79.000!\""
+            }
+          ]
+        },
+        {
+          "variant": "Nutrifarm Extra Virgin Olive Oil",
+          "size": "500ml",
+          "price": "Rp60.000",
+          "channel": "Instagram (promo Flash Live)",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Nutrifarm Extra Virgin Olive Oil 500ml hanya Rp60.000!\""
+            }
+          ]
+        },
+        {
+          "variant": "Paket Cuka Apel 500ML & Sari Lemon 500ML (di halaman pencarian Tokopedia)",
+          "size": "500ml + 500ml",
+          "price": "Rp62.000",
+          "channel": "Tokopedia (halaman find/search)",
+          "evidence": [
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"Rp62.000\""
+            },
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"NUTRIFARM PAKET CUKA APEL 500ML DAN SARI LEMON 500ML\""
+            }
+          ]
+        },
+        {
+          "variant": "Paket Daily Balance (Cuka Apel 500ml + Extra Virgin Olive Oil 500ml) (di halaman pencarian Tokopedia)",
+          "size": "500ml + 500ml",
+          "price": "Rp85.000",
+          "channel": "Tokopedia (halaman find/search)",
+          "evidence": [
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"NUTRIFARM PAKET DAILY BALANCE / CUKA APEL 500ML DAN EXTRA VIRGIN OLIVE OIL 500ML\""
+            },
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"Rp85.000\""
+            }
+          ]
+        },
+        {
+          "variant": "Nutrifarm Sari Lemon 1000 ML",
+          "size": "1000 ML",
+          "price": "Rp57,000",
+          "channel": "Lazada",
+          "evidence": [
+            {
+              "value": "https://www.lazada.co.id/tag/sari-buah-lemon-1000ml",
+              "snippet": "\"NUTRIFARM SARI LEMON 1000 ML. Rp57,000.\""
+            }
+          ]
+        },
+        {
+          "variant": "Nutrifarm Sari Lemon 1000 ML (paket/produk yang ditampilkan)",
+          "size": "1000 ML",
+          "price": "Rp66.000",
+          "channel": "Lazada",
+          "evidence": [
+            {
+              "value": "https://www.lazada.co.id/products/paket-super-1-nutrifarmcuka-apel-sari-lemon-madu-hutan-himalayan-salt-chia-seed-i8002072481.html",
+              "snippet": "\"SARI LEMON 1000 ML Rp66.000\""
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "Kategori produk (contoh)",
+          "value": "Cuka apel, sari lemon, chia seed, olive oil, madu, dan produk pangan/perawatan terkait",
+          "evidence": [
+            {
+              "value": "https://nutrifarmgroup.com",
+              "snippet": "\"Produk kami meliputi:\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Paket 3 in 1 (Cuka Apel 500ml + Sari Lemon 500ml + Chia Seed 70g)\""
+            }
+          ]
+        },
+        {
+          "name": "Klaim sertifikasi/izin edar (di kanal resmi)",
+          "value": "Halal & BPOM",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Halal & BPOM\""
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "Online di marketplace; Nutrifarm menyatakan tersedia secara online di marketplace (tautan disebut di situs group).",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://nutrifarmgroup.com",
+            "snippet": "\"Produk Nutrifarm tersedia secara online di marketplace berikut.\""
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "Produk berbahan alami, praktis, berkualitas, dan relevan untuk kebutuhan sehari-hari keluarga Indonesia.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Sejak awal, kami berkomitmen menghadirkan produk berbahan alami yang praktis, berkualitas\""
+            }
+          ]
+        },
+        {
+          "value": "Menekankan transaksi melalui toko resmi untuk memastikan produk asli dan informasi produk yang akurat.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"pastikan Anda hanya melakukan transaksi melalui toko resmi Nutrifarm.\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Produk terjamin asli\""
+            }
+          ]
+        },
+        {
+          "value": "Mengklaim rating/positioning pemasaran digital di akun resmi: #1 Apple Cider Vinegar Brand on e-Commerce; Top Brand/Top Social Media/Top Choice; Brand Choice; (juga disebut Halal & BPOM).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"#1 Apple Cider Vinegar Brand on e-Commerce\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"🥇 Top Brand, Top Social Media & Top Choice | 🏆 Brand Choice |\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Halal & BPOM\""
+            }
+          ]
+        }
+      ],
+      "customer_praise": [
+        {
+          "value": "Di halaman Tokopedia official store, toko ditampilkan dengan rating 4.9 dan angka penjualan/terjual yang sangat tinggi (mis. \"9 jt terjual\").",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.tokopedia.com/nutrifarmofficial",
+              "snippet": "\"4.9 (679,7 rb) • 9 jt terjual\""
+            }
+          ]
+        },
+        {
+          "value": "Pada halaman pencarian Tokopedia untuk cuka apel 500ml, beberapa produk paket ditampilkan dengan rating tinggi (mis. 4.9) dan terjual besar (mis. 100rb+ terjual).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"4.9\""
+            },
+            {
+              "value": "https://www.tokopedia.com/find/cuka-apel-nutrifarm-500ml",
+              "snippet": "\"100rb+ terjual\""
+            }
+          ]
+        }
+      ],
+      "customer_complaints": [],
+      "audience_signals": [
+        {
+          "value": "Kanal sosmed/brand menargetkan konsumen Indonesia yang mencari produk kesehatan/pangan berbahan alami; komunikasi menggunakan bahasa sehari-hari dan menyebut keluarga Indonesia.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"keluarga Indonesia\""
+            },
+            {
+              "value": "https://nutrifarmgroup.com",
+              "snippet": "\"mendukung gaya hidup sehat bagi masyarakat\""
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "Instagram resmi: @nutrifarmofficial (berisi promo, edukasi, dan peringatan toko palsu).",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"Nutrifarm Official (@nutrifarmofficial)\""
+            },
+            {
+              "value": "https://www.instagram.com/nutrifarmofficial?hl=en",
+              "snippet": "\"🚨 HATI-HATI TOKO PALSU MENGATASNAMAKAN NUTRIFARM\""
+            }
+          ]
+        },
+        {
+          "value": "TikTok resmi: @nutrifarm.official (contoh konten terkait produk & penghargaan).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.tiktok.com/@nutrifarm.official/video/7463770238895541510",
+              "snippet": "\"Nutrifarm resmi dapet TOP SOCIAL MEDIA SENTIMENT AWARD 2025\""
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "Brand Choice Award 2026 (disebut pada beberapa kanal; kategori berbeda-beda menurut sumber).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/reel/DZWg-qmI-9D?hl=en",
+              "snippet": "\"Selamat dan Sukses kepada Nutrifarm yang berhasil meraih Brand Choice Award 2026\""
+            },
+            {
+              "value": "https://www.youtube.com/watch?v=iWW3R8Z3yeE",
+              "snippet": "\"Nutrifarm Wins 2026 Brand Choice Award in Honey Category\""
+            }
+          ]
+        },
+        {
+          "value": "Di akun Instagram resmi juga disebut penghargaan (mis. TOP SOCIAL MEDIA SENTIMENT AWARD 2025).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.tiktok.com/@nutrifarm.official/video/7463770238895541510",
+              "snippet": "\"Nutrifarm resmi dapet TOP SOCIAL MEDIA SENTIMENT AWARD 2025\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Madurasa",
+      "product_details": [
+        {
+          "value": "Produk madu dalam beberapa format/varian, termasuk “Madu Murni”, “Minuman dengan Madu”, dan “Madu Multivitamin” (disebut sebagai produk unggulan di situs resmi).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Produk Unggulan\\n\\nMadu Murni\\n\\nMinuman dengan Madu\\n\\nMadu Multivitamin\""
+            }
+          ]
+        },
+        {
+          "value": "Situs resmi menampilkan varian “Madu Sachet Original” dengan varian 20g.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"#### Madu Sachet Original\\n\\nVarian : 20g\""
+            }
+          ]
+        },
+        {
+          "value": "Situs resmi menyebutkan kualitas diproduksi dengan standar “ISO & Halal” dan menyatakan telah dipercaya “lebih dari 40 tahun”.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Diproduksi dengan standar ISO & Halal\""
+            },
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Dipercaya lebih dari 40 tahun oleh keluarga Indonesia\""
+            }
+          ]
+        },
+        {
+          "value": "Halaman situs resmi (Home) juga memuat klaim terkait konsumsi harian “dalam jumlah wajar (1-2 sendok makan)”.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Madu sangat baik diminum setiap hari dalam jumlah wajar (1-2 sendok makan)\""
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": "Madurasa Murni Botol 150 g / Minuman rasa madu asli (produk botol)",
+          "size": "150 g",
+          "price": "Rp 19.900,00",
+          "channel": "Medicastore",
+          "evidence": [
+            {
+              "value": "https://medicastore.com/produk/Herbal/4087/madurasa-murni-botol-pet-150-gr",
+              "snippet": "\"Rp 19.900,00 / BTL\""
+            }
+          ]
+        },
+        {
+          "variant": "Madurasa Original 150 g (contoh harga toko online)",
+          "size": "150 g",
+          "price": "Rp21.100",
+          "channel": null,
+          "evidence": [
+            {
+              "value": "https://mentengfarma.com/products/madurasa-original-150-gram-minuman-rasa-madu-asli",
+              "snippet": null
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "Format/kemasan",
+          "value": "Sachet (contoh: 20g x 12) dan botol (contoh: 150 g).",
+          "evidence": [
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "\"Ukuran: 20g X 12'S\""
+            },
+            {
+              "value": "https://medicastore.com/produk/Herbal/4087/madurasa-murni-botol-pet-150-gr",
+              "snippet": "\"Madurasa Murni Botol Pet 150 g\""
+            }
+          ]
+        },
+        {
+          "name": "Sertifikasi/izin edar yang dicantumkan di retailer (contoh produk sachet)",
+          "value": "BPOM: MD 866611012220; Sertifikasi Halal: ID00410008270940823 (tercantum pada Watsons).",
+          "evidence": [
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "\"BPOM: MD 866611012220\""
+            },
+            {
+              "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+              "snippet": "\"Sertifikasi Halal: ID00410008270940823\""
+            }
+          ]
+        },
+        {
+          "name": "Klaim proses/ketahanan kualitas dari situs resmi",
+          "value": "Diproduksi dengan standar ISO & Halal; “Terpercaya sebagai pilihan madu terbaik sejak tahun 1984”.",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Diproduksi dengan standar ISO & Halal\""
+            },
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Terpercaya sebagai pilihan madu terbaik sejak tahun 1984.\""
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "Online retail (contoh: Watsons Indonesia; apotek/retail seperti Medicastore disebutkan untuk produk botol; marketplace lain muncul dalam hasil pencarian namun harga/halaman spesifik tidak semuanya diambil dari sumber yang jelas).",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://www.watsons.co.id/id/madurasa-original-box-20g-x-12-s/p/BP_43142",
+            "snippet": null
+          },
+          {
+            "value": "https://medicastore.com/produk/Herbal/4087/madurasa-murni-botol-pet-150-gr",
+            "snippet": "\"Madurasa Murni Botol Pet 150 g\""
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "“Terpercaya sebagai pilihan madu terbaik sejak tahun 1984.”",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Terpercaya sebagai pilihan madu terbaik sejak tahun 1984.\""
+            }
+          ]
+        },
+        {
+          "value": "“Diproduksi dengan standar ISO & Halal”.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Diproduksi dengan standar ISO & Halal\""
+            }
+          ]
+        },
+        {
+          "value": "Situs resmi menyarankan konsumsi harian “dalam jumlah wajar (1-2 sendok makan)”.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Madu sangat baik diminum setiap hari dalam jumlah wajar (1-2 sendok makan)\""
+            }
+          ]
+        },
+        {
+          "value": "Klaim “100% MADU MURNI” dan positioning “Part of @combiphar” pada akun Instagram resmi.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/madurasa_official?hl=en",
+              "snippet": "\"100% MADU MURNI\\nPart of @combiphar\""
+            }
+          ]
+        }
+      ],
+      "customer_praise": [
+        {
+          "value": "Di Tokopedia (halaman review yang muncul di hasil pencarian), disebutkan rating tinggi dan “99% pembeli merasa puas” untuk salah satu produk Madurasa (review page spesifik).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.tokopedia.com/duniasusubayi/madurasa-madu-asli-original-botol-150-gr-pet/review?spd=1275116793",
+              "snippet": "\"99% pembeli merasa puas\""
+            }
+          ]
+        },
+        {
+          "value": "Ada testimoni positif di hasil pencarian yang menyebut produk “rasa … enak” dan “kualitas kemurnian” (sebagai ringkasan ulasan pada hasil pencarian toko).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Madurasa+harga",
+              "snippet": "\"Pelanggan melaporkan bahwa produk ini menawarkan rasa yang lezat dan kualitas kemurnian yang luar biasa.\""
+            }
+          ]
+        }
+      ],
+      "customer_complaints": [
+        {
+          "value": "Tidak ditemukan keluhan spesifik yang dapat dipetik dengan kutipan langsung dari sumber yang berhasil diambil pada tool call ini.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Madurasa+review",
+              "snippet": null
+            }
+          ]
+        }
+      ],
+      "audience_signals": [
+        {
+          "value": "Situs resmi menargetkan keluarga/“keluarga Indonesia” dan penggunaan harian (konteks kesehatan/imunitas, lifestyle aktif).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.madurasa.co.id/",
+              "snippet": "\"Dipercaya lebih dari 40 tahun oleh keluarga Indonesia\""
+            },
+            {
+              "value": "https://www.instagram.com/madurasa_official?hl=en",
+              "snippet": "\"Riil fuel for your Active Lifestyle\""
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "Akun Instagram resmi: @madurasa_official (verified), menyatakan “100% MADU MURNI” dan menggunakan bahasa campaign “RIIL”.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/madurasa_official?hl=en",
+              "snippet": "\"Riil fuel for your Active Lifestyle\""
+            }
+          ]
+        },
+        {
+          "value": "Instagram/kolaborasi: posting menandai acara/brand olahraga (contoh: mention @combipharsports dan KOL).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/madurasa_official?hl=en",
+              "snippet": "\"Part of @combiphar\""
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "Penghargaan/rekognisi: artikel media menyebut “Mulai 2009 Madurasa meraih gelar Top Brand kategori madu” dan menyebut label halal serta sertifikat ISO 9001:2015 dan ISO 22000:2005.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://news.espos.id/raih-2-sertifikat-iso-madurasa-perkokoh-sebagai-market-leader-kategori-madu-di-indonesia-887647",
+              "snippet": "\"Mulai 2009 Madurasa meraih gelar Top Brand kategori madu.\""
+            },
+            {
+              "value": "https://news.espos.id/raih-2-sertifikat-iso-madurasa-perkokoh-sebagai-market-leader-kategori-madu-di-indonesia-887647",
+              "snippet": "\"sertifikat ISO 9001:2015\""
+            },
+            {
+              "value": "https://news.espos.id/raih-2-sertifikat-iso-madurasa-perkokoh-sebagai-market-leader-kategori-madu-di-indonesia-887647",
+              "snippet": "\"ISO 22000: 2005\""
+            }
+          ]
+        },
+        {
+          "value": "Profil perusahaan (Jobstreet) juga menyebut “TOP BRAND kategori madu sejak 2009” serta sertifikasi ISO 9001:2015 dan ISO 22000:2005.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://id.jobstreet.com/id/companies/madurasa-unggulan-nusantara-168559200055276",
+              "snippet": "\"TOP BRAND kategori madu sejak 2009\""
+            },
+            {
+              "value": "https://id.jobstreet.com/id/companies/madurasa-unggulan-nusantara-168559200055276",
+              "snippet": "\"ISO 9001:2015 dan ISO 22000:2005\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Madu TJ",
+      "product_details": [
+        {
+          "value": "100% madu pilihan; diproduksi secara higienis dengan teknologi modern",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Merupakan 100% madu pilihan yang diproduksi secara higienis dengan teknologi modern”"
+            }
+          ]
+        },
+        {
+          "value": "Dikemas dalam botol P.E.T food grade; dilengkapi tutup anti tumpah “TJ Lock”",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“dikemas dalam botol P.E.T food grade … dilengkapi dengan tutup anti tumpah TJ Lock”"
+            }
+          ]
+        },
+        {
+          "value": "Madu TJ disebut diproduksi dengan standard farmasi; terdaftar di Badan POM; sertifikasi Halal MUI; lulus uji Standar Nasional Indonesia (SNI) untuk keasliannya",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Madu TJ merupakan satu satunya madu yang diproduksi dengan standard farmasi, terdaftar di Badan POM, sudah mendapatkan sertifikasi Halal dari MUI, dan telah lulus uji Standar Nasional Indonesia (SNI) untuk keasliannya.”"
+            }
+          ]
+        },
+        {
+          "value": "Mengandung klaim “segala kebaikan madu asli” untuk membantu menjaga kesehatan, stamina, dan daya tahan tubuh",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Mengandung segala kebaikan madu asli yang dapat membantu menjaga kesehatan, stamina, dan daya tahan tubuh.”"
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": "Madu TJ Murni",
+          "size": "150 gr",
+          "price": "Rp39.748",
+          "channel": "AloDokter (AloShop)",
+          "evidence": [
+            {
+              "value": "https://www.alodokter.com/aloshop/products/madu-murni-tj-150-gr/61b37f07b5a5e2062d979aa8",
+              "snippet": "“Rp39.748 Per BOTOL”"
+            }
+          ]
+        },
+        {
+          "variant": "Madu TJ Kurma",
+          "size": "150 gr",
+          "price": "Rp20.400",
+          "channel": "Apotek Mandjur",
+          "evidence": [
+            {
+              "value": "https://www.mandjur.co.id/products/madu-tj-kurma-150-gr",
+              "snippet": "“Original price Rp 20.400,00”"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": null,
+          "price": "Rp23.280",
+          "channel": "Blibli (daftar harga produk 150 g)",
+          "evidence": [
+            {
+              "value": "https://www.blibli.com/jual/tresno-joyo-madu-murni-150-gr",
+              "snippet": "“Tresno Joyo Madu TJ [150 g], Rp23.280”"
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "Kemasan & fitur",
+          "value": "Botol P.E.T food grade + tutup anti tumpah TJ Lock",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“dikemas dalam botol P.E.T food grade … dilengkapi dengan tutup anti tumpah TJ Lock”"
+            }
+          ]
+        },
+        {
+          "name": "Legalitas/standar (klaim merek)",
+          "value": "Standard farmasi; terdaftar Badan POM; Halal MUI; lulus uji SNI untuk keasliannya",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“terdaftar di Badan POM … sertifikasi Halal dari MUI … lulus uji … (SNI) untuk keasliannya.”"
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "Ultra Sakti (official brand/product page); juga dijual di marketplace & apotek online seperti Tokopedia, Lazada, Shopee, Blibli, K24Klik, AloDokter/AloShop, dan lainnya",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://ultrasakti.com/madu-tj",
+            "snippet": "“Madu TJ …”"
+          },
+          {
+            "value": "https://www.tokopedia.com/find/madu-tj",
+            "snippet": null
+          },
+          {
+            "value": "https://www.lazada.co.id/tag/harga-madu-tj-150-g",
+            "snippet": null
+          },
+          {
+            "value": "https://shopee.co.id/Madu-TJ-Murni-150-gr-(Free-Packing-Bubble-Wrap-kardus)-i.215220900.5546157672",
+            "snippet": null
+          },
+          {
+            "value": "https://www.k24klik.com/p/madu-tj-murni-150g-1795",
+            "snippet": null
+          },
+          {
+            "value": "https://www.alodokter.com/aloshop/products/madu-murni-tj-150-gr/61b37f07b5a5e2062d979aa8",
+            "snippet": null
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "Madu TJ adalah “pelopor produk madu dalam kemasan P.E.T pertama di Indonesia.”",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Madu TJ adalah pelopor produk madu dalam kemasan P.E.T pertama di Indonesia.”"
+            }
+          ]
+        },
+        {
+          "value": "Merek menyatakan “satu-satunya madu” diproduksi dengan standard farmasi, terdaftar Badan POM, bersertifikasi Halal MUI, dan lulus uji SNI untuk keasliannya.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Madu TJ merupakan satu satunya madu yang diproduksi dengan standard farmasi, terdaftar di Badan POM, sudah mendapatkan sertifikasi Halal dari MUI, dan telah lulus uji Standar Nasional Indonesia (SNI) untuk keasliannya.”"
+            }
+          ]
+        },
+        {
+          "value": "Mengklaim telah memperoleh penghargaan seperti TOP Brand Award sejak 2015 hingga sekarang dan penghargaan lain.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Madu TJ juga telah memperoleh berbagai penghargaan seperti : *TOP Brand Award* sejak tahun 2015 hingga sekarang, *Indonesia Best Brand Award, Indonesia Original Brand*, …”"
+            }
+          ]
+        },
+        {
+          "value": "Mengklaim penjualan nomor 1 di Indonesia (klaim di halaman produk).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“Kepercayaan masyarakat Indonesia … menjadikan Madu TJ sebagai produk madu dengan penjualan nomor 1 di Indonesia.”"
+            }
+          ]
+        }
+      ],
+      "customer_praise": [
+        {
+          "value": "Pengguna menyebut kualitas/produk sesuai (contoh ulasan: “barang sudah sampai, kualitas produk sangat baik, jumlah pas dan harga bersaing”).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=%22Madu+TJ%22+%22review%22+%22150%22",
+              "snippet": "“barang sudah sampai, kualitas produk sangat baik, jumlah pas dan harga bersaing.”"
+            }
+          ]
+        },
+        {
+          "value": "Dalam ulasan lain, pengguna menyebut “rasa … manis dan lezat” serta sesuai untuk konsumsi sehari-hari (cuplikan dari ringkasan).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Madu+TJ+murni+150+g+ulasan",
+              "snippet": null
+            }
+          ]
+        }
+      ],
+      "customer_complaints": [
+        {
+          "value": "Ada keluhan/komentar bahwa produk terasa “campurannya” (kata-kata pengguna yang membahas keraguan ke-murnian).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=Madu+TJ+murni+150+g",
+              "snippet": "“Aku tuh bbrpa bulan lalu beli madu ini di shopi. Madunya ya begitu sih, tapi terasa banget campurannya.”"
+            }
+          ]
+        }
+      ],
+      "audience_signals": [
+        {
+          "value": "Kecenderungan target: keluarga/anggota keluarga yang mengonsumsi madu sebagai rutinitas harian (terlihat dari klaim pemakaian umum dan ulasan blog).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://ptmasplus.com/product/detail/290/madu-tj-murni-150-gr",
+              "snippet": "“CARA PENGGUNAAN : Untuk seluruh anggota keluarga 3 kali sehari,1 - 2 sendok makan.”"
+            },
+            {
+              "value": "https://www.andiyaniachmad.com/2019/08/review-madu-tj-super-madu-asli-untuk.html",
+              "snippet": "“Biasanya kami mengonsumsi Madu TJ ini … Bahkan terkadang bisa diminum langsung …”"
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "Instagram: akun “Madu TJ Official (@madutj_pilihanku)”",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/madutj_pilihanku?hl=en",
+              "snippet": null
+            },
+            {
+              "value": "https://www.facebook.com/MaduTJ",
+              "snippet": "“Official Fan Pages of MADU TJ”"
+            }
+          ]
+        },
+        {
+          "value": "Halaman brand/product: Ultra Sakti (official site) memiliki halaman khusus “Madu TJ”.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“## MADU TJ”"
+            }
+          ]
+        },
+        {
+          "value": "Konten promosi/voucher yang mengarahkan ke Ultra Sakti Official Store (contoh lewat posting akun Madu TJ).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/madutj_pilihanku?hl=en",
+              "snippet": "“Belanja di Ultra Sakti Official Store … VOUCHER SUBSIDI 20%”"
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "Liputan6 menyebut Madu TJ sebagai produk PT Ultra Sakti dan menyatakan memperoleh penghargaan Top Brand Award sejak 2015 hingga sekarang (dengan daftar penghargaan lain).",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.liputan6.com/hot/read/5158123/pt-ultra-sakti-dan-produknya-perusahaan-yang-bergerak-di-bidang-farmasi",
+              "snippet": "“memperoleh berbagai penghargaan seperti TOP Brand Award sejak tahun 2015 hingga sekarang, …”"
+            }
+          ]
+        },
+        {
+          "value": "Ultra Sakti (situs resmi) mengklaim penghargaan Top Brand Award sejak 2015 hingga sekarang dan penghargaan lain.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/madu-tj",
+              "snippet": "“TOP Brand Award sejak tahun 2015 hingga sekarang, Indonesia Best Brand Award …”"
+            }
+          ]
+        },
+        {
+          "value": "Ultra Sakti mengumumkan penghargaan 2024 untuk Madu TJ (FreshCare, Madu TJ, HOTIN Cream).",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://ultrasakti.com/freshcare-madu-tj-dan-hotin-cream-borong-penghargaan-bergengsi-pada-tahun-2024",
+              "snippet": "“3rd Winner Indonesia Best Selling Brands in E-Commerce Market 2024 untuk kategori Honey”"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

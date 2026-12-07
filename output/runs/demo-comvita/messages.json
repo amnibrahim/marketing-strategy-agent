@@ -1,0 +1,124 @@
+{
+  "messages": [
+    {
+      "reasoning": "Targetnya orang tua/pengasuh yang lagi cari yang “jelas” dan minim drama: anak pakai, tapi yang penting levelnya terukur. Diferensiasi Comvita ada di sistem UMF™ + MGO yang ditulis per varian (UMF 5+/10+/15+/20+ dengan MGO tertentu) dan klaim “UMF LEVEL GUARANTEED” di IG. Ini beda dari kompetitor madu lain yang lebih banyak bicara “harian/natural/halal” tanpa sistem grade UMF/MGO yang sama.",
+      "target_segment": "Orang tua/pengasuh anak yang ingin madu dengan level potensi jelas (khususnya saat pilih untuk Si Kecil)",
+      "competitor_comparison": "Comvita unggul karena punya sistem grade UMF™ dan MGO yang ditampilkan jelas di katalog. Best Honey lebih menonjolkan jenis madu (multiflora/hutan liar) dan benefit harian serta kemasan botol kaca, bukan sistem UMF/MGO. Nutrifarm dan Madurasa juga fokus ke lifestyle alami + klaim Halal & BPOM, tapi tidak ada padanan sistem UMF/MGO yang setara di profil yang diberikan.",
+      "differentiator": "UMF™ level + MGO tertera per varian (UMF 5+/10+/15+/20+) sehingga tingkat potensi terasa lebih terukur",
+      "evidence": [
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 15+ Mānuka Honey … UMF 15+   MGO 514+”"
+        },
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 10+ Mānuka Honey … UMF 10+   MGO 263+”"
+        },
+        {
+          "value": "https://www.instagram.com/comvita.id?hl=en",
+          "snippet": "“Madu Manuka Asli Itu UMF LEVEL GUARANTEED”"
+        }
+      ],
+      "key_message": "Kalau buat anak, pilih yang levelnya jelas. Comvita Manuka Honey UMF™ 5+/10+/15+/20+ dengan MGO tertera—jadi kamu bisa pilih potensi yang sesuai.",
+      "claim_safety": "verifiable",
+      "claim_safety_note": "UMF™ dan MGO per varian tertera di katalog Comvita; klaim “UMF LEVEL GUARANTEED” muncul di IG Comvita Indonesia. Klaim efek kesehatan spesifik tidak dibuat.",
+      "taglines": [
+        {
+          "reasoning": "Bahasa buat orang tua: simpel, langsung ke “levelnya jelas”.",
+          "text": "UMF-nya Jelas, Pilih Sesuai.",
+          "meaning_en": "The UMF is clear—choose what fits."
+        },
+        {
+          "reasoning": "Mainkan rasa percaya saat belanja online: level terjamin.",
+          "text": "UMF Level Dijamin, Biar Tenang.",
+          "meaning_en": "UMF level is guaranteed, so you feel at ease."
+        },
+        {
+          "reasoning": "Pendek untuk kebutuhan cepat saat scroll Instagram.",
+          "text": "UMF 5+ Sampai 20+, Ada Pilihannya.",
+          "meaning_en": "UMF 5+ to 20+, there’s an option."
+        }
+      ]
+    },
+    {
+      "reasoning": "Targetnya yang super concern ke “aman & legal” untuk keluarga. Diferensiasi Comvita: ada klaim “BPOM Certified & HALAL” di IG Indonesia. Ini bisa diposisikan sebagai pembeda dari kompetitor yang juga menyebut halal/BPOM, tapi di profil kompetitor tidak sekuat kombinasi dengan sistem UMF/MGO (dan untuk Best Honey klaim SNI/ Sucofindo hanya low confidence). Jadi fokus: Comvita = UMF/MGO + BPOM & halal.",
+      "target_segment": "Keluarga yang ingin produk yang aman, halal, dan sesuai regulasi saat beli online",
+      "competitor_comparison": "Nutrifarm dan Madurasa sama-sama menonjolkan “Halal & BPOM” di profil mereka. Namun Comvita menambah diferensiasi UMF™/MGO yang tertera per varian, yang tidak muncul pada profil kompetitor. Best Honey juga mengklaim Halal & BPOM, tapi bukti pengujian SNI/Sucofindo di profil hanya low confidence dan tetap tidak punya sistem UMF/MGO.",
+      "differentiator": "Klaim BPOM Certified & Halal dari Comvita Indonesia yang dikombinasikan dengan UMF/MGO",
+      "evidence": [
+        {
+          "value": "https://www.instagram.com/comvita.id?hl=en",
+          "snippet": "“✨BPOM Certified & HALAL”"
+        },
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 20+ Mānuka Honey … UMF 20+   MGO 829+”"
+        },
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 5+ Mānuka Honey … UMF 5+   MGO 83+”"
+        }
+      ],
+      "key_message": "Buat keluarga, aman itu penting. Comvita Manuka Honey ada klaim BPOM Certified & Halal, plus UMF™ dan MGO tertera per varian biar kamu belinya lebih yakin.",
+      "claim_safety": "needs_proof",
+      "claim_safety_note": "Klaim BPOM Certified & Halal dan UMF/MGO tertera di evidence. Tapi untuk “BPOM Certified” seharusnya butuh bukti nomor/halaman BPOM spesifik; profil yang diberikan hanya menunjukkan klaim di IG, bukan dokumen BPOM yang bisa diverifikasi.",
+      "taglines": [
+        {
+          "reasoning": "Konversi cepat untuk yang butuh reassurance.",
+          "text": "BPOM & Halal, UMF-nya Tertera.",
+          "meaning_en": "BPOM & Halal, and the UMF is stated."
+        },
+        {
+          "reasoning": "Nada tenang buat keputusan belanja keluarga.",
+          "text": "Tenang Pilih Manuka Honey.",
+          "meaning_en": "Choose Manuka Honey with peace of mind."
+        },
+        {
+          "reasoning": "Mainkan ‘tertera’ supaya terasa bukti.",
+          "text": "Yang Jelas di Label: UMF + MGO.",
+          "meaning_en": "What’s clear on the label: UMF + MGO."
+        }
+      ]
+    },
+    {
+      "reasoning": "Targetnya pembeli e-commerce yang suka beli sesuai kebutuhan dan bisa membandingkan varian. Diferensiasi: Comvita punya beberapa level UMF (5+/10+/15+/20+) di jar yang sama, sehingga mudah “naik level” tanpa pindah merek. Kunci evidence: varian UMF 5+/10+/15+/20+ dengan MGO berbeda di katalog. Kompetitor umumnya membahas jenis madu/konten alami atau pilihan rasa/format, bukan sistem grade yang naik level seperti ini.",
+      "target_segment": "Pembeli online yang suka pilih varian bertahap (dari yang ringan sampai yang lebih tinggi) tanpa bingung",
+      "competitor_comparison": "Comvita punya struktur varian yang jelas dari UMF 5+ sampai 20+. Best Honey lebih ke jenis madu (multiflora/hutan liar) dan kemasan, bukan grading potensi berlapis. Nutrifarm/Madurasa lebih ke paket/format dan klaim lifestyle, bukan sistem UMF/MGO naik level sebagaimana di profil Comvita.",
+      "differentiator": "Pilihan level UMF bertingkat (UMF 5+/10+/15+/20+) dengan MGO yang berbeda",
+      "evidence": [
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 5+ … UMF 5+   MGO 83+”"
+        },
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 10+ … UMF 10+   MGO 263+”"
+        },
+        {
+          "value": "https://comvita.com/collections/all",
+          "snippet": "“UMF 20+ … UMF 20+   MGO 829+”"
+        }
+      ],
+      "key_message": "Mulai dari level yang nyaman, lalu naik sesuai kebutuhan. Comvita Manuka Honey UMF™ 5+/10+/15+/20+ tersedia dalam jar, dengan MGO tertera di setiap pilihan.",
+      "claim_safety": "verifiable",
+      "claim_safety_note": "UMF dan MGO per varian tertera di katalog Comvita. Klaim “sesuai kebutuhan” bersifat umum; tidak menyebut manfaat kesehatan spesifik.",
+      "taglines": [
+        {
+          "reasoning": "Bahasa belanja online: gampang pilih dan naik level.",
+          "text": "Mulai dari 5+, Naik ke 20+.",
+          "meaning_en": "Start at 5+, go up to 20+."
+        },
+        {
+          "reasoning": "Sederhana dan fokus pada pilihan.",
+          "text": "Pilih Level UMF Kamu.",
+          "meaning_en": "Choose your UMF level."
+        },
+        {
+          "reasoning": "Berbasis label yang ditulis.",
+          "text": "UMF Naik, MGO Beda.",
+          "meaning_en": "UMF goes up, MGO is different."
+        }
+      ]
+    }
+  ]
+}

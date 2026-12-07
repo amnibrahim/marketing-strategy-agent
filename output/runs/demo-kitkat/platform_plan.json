@@ -1,0 +1,56 @@
+{
+  "plans": [
+    {
+      "reasoning": "以台灣便利商店/量販導購與「口感新品/限量」話題為主，採用社群＋通路端的短週期投放，最能對準 15–34 的嘗新/收藏動機並降低即買門檻；預算選 mid 以支撐 3-4 個同步觸點。",
+      "budget_level": "mid",
+      "channels": [
+        {
+          "channel_reasoning": "Facebook 粉專與日常資訊型觸達符合台灣受眾的品牌導流習慣，能用「圖鑑/限量」驅動收藏與到店尋找。",
+          "group": "social_media",
+          "channel": "Facebook（雀巢/KitKat 相關粉絲專頁導流頁貼文與影片）",
+          "format_reasoning": "用短影片/貼文做新品口味與販售節奏的重點整理，再用留言互動（收藏/口味投票）強化話題延伸。",
+          "content_format": "影片+貼文輪播（新品/圖鑑口味清單）",
+          "message_reasoning": "用限量與收藏機制先抓注意，讓受眾知道「不是只有一款」，再接續去通路找得到的口味。",
+          "message_carried": "收一套，換一口新口味",
+          "frequency_reasoning": "需要足夠曝光讓新口味被記住並形成到店搜尋行為，但不宜太密集造成疲乏；以連續上架期維持可見度。",
+          "frequency_range": "3-5 次/週（貼文或影片合計）"
+        },
+        {
+          "channel_reasoning": "Instagram Reels/限動更貼近年輕族群的口感短影音消費習慣，適合用「一口懂」的咔滋口感建立即時好感。",
+          "group": "social_media",
+          "channel": "Instagram（Reels＋限時動態 Ads/貼文擴散）",
+          "format_reasoning": "Reels 用特寫咬下瞬間/威化脆響節奏，限動用快速產品呈現與到店提醒，形成看懂→想買。",
+          "content_format": "Reels（口感咬下特寫）+限時動態（新品/口味輪播）",
+          "message_reasoning": "「脆香」屬於強感官差異，適合用短內容在社群端建立偏好、降低比較成本。",
+          "message_carried": "脆得剛剛好，香濃也到位",
+          "frequency_reasoning": "短影音需要多次觸達才能讓視覺口感印象落地，同時用限動分流提高效率。",
+          "frequency_range": "4-6 次/週（Reels/限動合計），限動高於或等於 Reels"
+        },
+        {
+          "channel_reasoning": "KitKat 在台主要實體可得性集中在 7-11、全家、萊爾富、OK，以及全聯/家樂福的指定口味；在通路端直接投放可最大化把線上興趣轉成購買。",
+          "group": "other",
+          "channel": "超商/量販通路數位導購（7-ELEVEN、全家、萊爾富、OK 與全聯/家樂福的店內/通路數位看板或通路APP推薦資產）",
+          "format_reasoning": "使用「新品/限量」與貨架尋找導向素材，降低消費者到店後的搜尋成本。",
+          "content_format": "店內/通路端數位海報素材＋短引導卡（新品上市/口味圖鑑）",
+          "message_reasoning": "針對「購買觸發點：促銷/限量上架」，直接用口感或圖鑑主張縮短決策距離。",
+          "message_carried": "威化咔滋，巧克力更香濃",
+          "frequency_reasoning": "通路端曝光應在新品上架與促銷週期內集中，維持到貨感與記憶強度。",
+          "frequency_range": "整體投放期內重複出現，約 6-10 次/天等級的輪播曝光（以素材輪替計），以週期加權而非單日大量投放"
+        },
+        {
+          "channel_reasoning": "在「想更安心、關注來源」的人群上，用永續來源主張能提高品牌信任，並補強僅靠口感可能較快淡忘的問題。",
+          "group": "social_media",
+          "channel": "YouTube（台灣受眾的品牌/娛樂影片前貼、以及可跳過廣告再行銷）",
+          "format_reasoning": "用中短篇品牌故事/來源說明型素材，能把「可可亞計畫」講清楚且不會像硬促銷那樣被跳過。",
+          "content_format": "可可來源/永續簡短品牌影片（15-30 秒）",
+          "message_reasoning": "永續來源屬於差異化背書，適合在已被口感/新品吸引後再導入「為什麼值得」的理由。",
+          "message_carried": "可可有來源，甜點更安心",
+          "frequency_reasoning": "此訊息偏信任累積，頻率不必像口感那樣高，但要在投放中段補足觀看與回想。",
+          "frequency_range": "2-4 次/週（同受眾）"
+        }
+      ],
+      "duration_reasoning": "用 6-8 週的上架/話題節奏：前 2-3 週以圖鑑與口感建立認知，中段導入來源安心感，後段加強通路導購把收藏意圖轉為購買。",
+      "duration_range": "6-8 週"
+    }
+  ]
+}

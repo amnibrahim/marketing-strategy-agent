@@ -1,0 +1,684 @@
+{
+  "client": {
+    "name": "KitKat",
+    "product_details": [
+      {
+        "value": "採用雀巢可可計畫所生產的可可豆製作，並搭配酥脆威化餅",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "採用雀巢可可計畫所生產的優質可可豆製作出的巧克力口感更香濃、搭配酥脆威化餅"
+          }
+        ]
+      },
+      {
+        "value": "雀巢專業餐飲頁面指出 KitKat 也有用於餐飲通路的產品（如巧克力脆片、可可威化抹醬等）",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "近年更推出各式專業餐飲通路適用產品，例如KitKat奇巧巧克力脆片和KitKat奇巧可可威化抹醬"
+          }
+        ]
+      },
+      {
+        "value": "雀巢台灣新聞稿（KitKat 巧克力圖鑑）列出多個品項/口味（含季節限定、區域限定與經典款）",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "雀巢 KitKat 巧克力圖鑑收錄多款限量發售新作，其中「季節限定版」收錄 2 款全新巧克力"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "雀巢 KitKat 巧克力圖鑑收錄 3 款「經典款」，包括招牌香甜「KitKat 酥脆威化巧克力」、馥郁醇厚的「KitKat 濃黑口味巧克力」及苦甜尾韻結合抹茶香氣的「KitKat 宇治抹茶」"
+          }
+        ]
+      },
+      {
+        "value": "以區域限定/聯名為賣點：Lotus Biscoff 聯名的「KitKat 蓮花脆餅酥脆威化巧克力」等",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "由 KitKat 巧克力與比利時品牌 Lotus Biscoff 合作的聯名口味"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "與比利時知名品牌 Lotus Biscoff 蓮花脆餅聯名的「KitKat 蓮花脆餅酥脆威化巧克力」"
+          }
+        ]
+      },
+      {
+        "value": "區域限定/口味敘述包含：榛果威化巧克力、穀香威化巧克力等（以新聞稿用語呈現）",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "馥郁香濃的杜拜限定「KitKat 榛果口味威化巧克力」"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "日本新口味、杜拜限定口味及與比利時品牌聯名產品"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "加入全穀小麥粉，減去 40% 砂糖添加量"
+          }
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "variant": "（季節限定）KitKat 番薯威化巧克力 / 116g",
+        "size": "116g / 袋",
+        "price": "建議售價 NT$145 / 袋（限時優惠價 NT$130 / 袋）",
+        "channel": "全聯獨家販售（限時優惠資訊見新聞稿）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "建議售價 NT$145 / 袋\n限時優惠價 NT$130 / 袋\n販售通路 全聯獨家販售"
+          }
+        ]
+      },
+      {
+        "variant": "（季節限定）KitKat 甘栗威化巧克力 / 116g",
+        "size": "116g / 袋",
+        "price": "建議售價 NT$182 / 袋（限時優惠價 NT$130 / 袋）",
+        "channel": "家樂福獨家販售（限時優惠資訊見新聞稿）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "建議售價 NT$182 / 袋\n限時優惠價 NT$130 / 袋\n販售通路 家樂福獨家販售"
+          }
+        ]
+      },
+      {
+        "variant": "（經典款）KitKat 酥脆威化巧克力 / 片",
+        "size": "（片）",
+        "price": "建議售價：NT$39 / 片",
+        "channel": "7-11、全家、萊爾富、OK（以新聞稿列出的通路）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "建議售價 建議售價：NT$39 / 片\n販售通路 7-11、全家、萊爾富、OK"
+          }
+        ]
+      },
+      {
+        "variant": "（經典款）KitKat 酥脆威化巧克力（袋裝/入）",
+        "size": "（袋(入)）",
+        "price": "建議售價 NT$49 / 袋(入)",
+        "channel": "全家（新聞稿列出的「盒裝」價格欄位）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "盒裝：建議售價 NT$49 / 袋(入)\n販售通路 7-11、全家、萊爾富、OK"
+          }
+        ]
+      },
+      {
+        "variant": "（新品/聯名文章）KitKat 黑白巧風味奇趣威化",
+        "size": "單條",
+        "price": "單條建議售價59元",
+        "channel": "7-ELEVEN",
+        "evidence": [
+          {
+            "value": "https://www.google.com/search?q=KitKat+%E5%8F%B0%E7%81%A3+%E6%96%B0%E5%93%81+%E9%BB%91%E7%99%BD%E5%B7%A7+%E5%A5%87%E8%B6%A3%E5%A8%81%E5%8C%96+59+%E4%B8%A6%E5%96%AE%E6%A2%9D+7-ELEVEN",
+            "snippet": "「KitKat黑白巧風味奇趣威化」7-ELEVEn 限定販售，單條建議售價59元"
+          }
+        ]
+      }
+    ],
+    "key_attributes": [
+      {
+        "name": "產品形態",
+        "value": "巧克力口味威化餅/威化巧克力（巧克力搭配威化餅）",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "搭配酥脆威化餅"
+          }
+        ]
+      },
+      {
+        "name": "可可來源/可持續主张",
+        "value": "雀巢可可亞計畫（可可來源經「雀巢可可亞計畫」取得）",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "可可來源經「雀巢可可亞計畫」取得，本計畫致力於可可永續發展並改善可可農生活條件。"
+          }
+        ]
+      },
+      {
+        "name": "口味/系列（示例）",
+        "value": "季節限定、區域限定、經典款（含酥脆威化、濃黑口味、宇治抹茶等；並包含聯名款）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "雀巢 KitKat 巧克力圖鑑收錄 3 款「經典款」"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "由 KitKat 巧克力與比利時品牌 Lotus Biscoff 合作的聯名口味"
+          }
+        ]
+      },
+      {
+        "name": "區域/國家限定風味（示例）",
+        "value": "杜拜限定（榛果）、比利時聯名（Lotus Biscoff）、日本季節限定（番薯/甘栗等）",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "杜拜限定「KitKat 榛果口味威化巧克力」"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "比利時品牌 Lotus Biscoff"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "日本季節限定「KitKat 番薯威化」"
+          }
+        ]
+      }
+    ],
+    "where_sold": {
+      "value": "7-11、全家、萊爾富、OK；以及全聯、家樂福（依具體口味/包裝通路而異）",
+      "confidence": "high",
+      "evidence": [
+        {
+          "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+          "snippet": "販售通路 7-11、全家、萊爾富、OK"
+        },
+        {
+          "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+          "snippet": "販售通路 全聯獨家販售\n家樂福獨家販售"
+        }
+      ]
+    },
+    "brand_claims": [
+      {
+        "value": "巧克力口感更香濃，搭配酥脆威化餅",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "採用雀巢可可計畫所生產的優質可可豆製作出的巧克力口感更香濃、搭配酥脆威化餅"
+          }
+        ]
+      },
+      {
+        "value": "可可來源經「雀巢可可亞計畫」取得，致力於可可永續發展並改善可可農生活條件",
+        "confidence": "high",
+        "evidence": [
+          {
+            "value": "https://www.nestleprofessional.tw/kitkat",
+            "snippet": "可可來源經「雀巢可可亞計畫」取得，本計畫致力於可可永續發展並改善可可農生活條件。"
+          }
+        ]
+      },
+      {
+        "value": "雀巢台灣新聞稿：提出「巧克力圖鑑」並宣稱多款限量新品、經典款與期間優惠",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "雀巢 KitKat 巧克力至今已推出超過 300 種獨特風味，在全球超過 80 個國家吸粉無數！"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "享有經典款超商第二件 6 折"
+          }
+        ]
+      }
+    ],
+    "customer_praise": [
+      {
+        "value": "（示例）社群討論：提到「好吃」與「不甜/脆/扎實」等正向感受（摘自討論頁面片段）",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://www.google.com/search?q=KitKat+%E5%8F%B0%E7%81%A3+%E8%A9%95%E5%83%B9+%E4%BE%BF%E5%AE%B6%E5%85%A8%E5%AE%B6%E5%BE%AE%E6%96%BD%E7%89%A9+%E5%96%9C%E6%AD%A1",
+            "snippet": "狂讚它「好吃而且不甜，吃起來很脆很扎實」"
+          }
+        ]
+      }
+    ],
+    "customer_complaints": [],
+    "audience_signals": [
+      {
+        "value": "便利商店零食/日常甜點消費場景（由新聞稿通路與優惠活動/社群問答片段指向）",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "即日起於全台指定通路限量販售季節限定新品"
+          },
+          {
+            "value": "https://www.google.com/search?q=KitKat+%E5%8F%B0%E7%81%A3+%E8%A9%95%E5%83%B9+%E4%BE%BF%E5%AE%B6%E5%85%A8%E5%AE%B6%E5%BE%AE%E6%96%BD%E7%89%A9+%E5%96%9C%E6%AD%A1",
+            "snippet": "全家(不確定其他超商有無) ... 《商品名稱/價格》 ..."
+          }
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "value": "雀巢台灣新聞稿提到活動與參與（參考雀巢粉絲專頁）",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "活動詳情請參考雀巢粉絲專頁( https://zh-tw.facebook.com/NestleTW)"
+          }
+        ]
+      },
+      {
+        "value": "社群平台討論/提及（以搜尋片段呈現，未能確認單一官方帳號）",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://www.google.com/search?q=Kitkat+Taiwan+%E7%9B%B4%E6%92%AD+%E5%96%AE%E6%A2%9D+59+%E5%96%9C%E5%AD%98+%E4%BA%BA",
+            "snippet": "TikTok ..."
+          }
+        ]
+      }
+    ],
+    "reputation": [
+      {
+        "value": "產品以多口味、多國/區域限定與聯名為特色，並以「巧克力圖鑑」方式做市場推廣（屬於官方新聞稿宣傳內容）",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "呼叫巧克力控 雀巢KitKat推出最新巧克力圖鑑"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "雀巢 KitKat 巧克力圖鑑收藏多款首發新品"
+          }
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Snickers（士力架）",
+      "product_details": [
+        {
+          "value": "巧克力棒，內含花生、牛軋糖（nougat）、焦糖，外層包覆牛奶巧克力",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“Packed with peanuts, caramel and nougat then coated with milk chocolate, SNICKERS® bars…”"
+            }
+          ]
+        },
+        {
+          "value": "品牌口號/情境：「You’re Not You When You’re Hungry」",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/news-and-stories/press-releases-statements/snickers-hungry-skies-new-campaign",
+              "snippet": "“SNICKERS brand has dominated the category… serving as a satisfying solution for those ‘You’re Not You When You’re Hungry’ moments.”"
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": "Snickers 士力架 巧克力 50g 12入",
+          "size": "50g*12",
+          "price": "$409",
+          "channel": "PChome 24h購物",
+          "evidence": [
+            {
+              "value": "https://24h.pchome.com.tw/store/DBAEL3",
+              "snippet": "“【Snickers士力架】花生巧克力 50g12入 … $409”"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "18g*37入",
+          "price": "$399",
+          "channel": "momo購物網",
+          "evidence": [
+            {
+              "value": "https://www.momoshop.com.tw/product/11691567",
+              "snippet": "“Snickers 士力架花生巧克力樂享包18g*37入(零食/點心). $399.”"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "18g*37入*2包",
+          "price": "$699",
+          "channel": "momo購物網",
+          "evidence": [
+            {
+              "value": "https://www.momoshop.com.tw/product/11954690",
+              "snippet": "“【Snickers 士力架】花生巧克力樂享包18g*37入*2包(零食/點心). $699.”"
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "核心配方元素（品牌描述）",
+          "value": "花生 + 焦糖 + 牛軋糖（nougat）+ 牛奶巧克力外層",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“Packed with peanuts, caramel and nougat then coated with milk chocolate…”"
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "台灣電商（例：PChome 24h購物、momo購物網）以及便利商店通路（官方社群提及在 7-ELEVEN、全家購買）",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "value": "https://24h.pchome.com.tw/store/DBAEL3",
+            "snippet": "“PChome 24h購物… 【Snickers士力架】花生巧克力 50g12入 … $409”"
+          },
+          {
+            "value": "https://www.momoshop.com.tw/product/11691567",
+            "snippet": "“momo購物網… Snickers 士力架花生巧克力樂享包18g*37入… $399.”"
+          },
+          {
+            "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+            "snippet": "“快前往最近的7-ELEVEN 點亮你一天的能量✨”"
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "品牌定位：世界熱賣巧克力棒，花生/焦糖/牛軋糖+牛奶巧克力包覆",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“The world’s best-selling candy bar. Packed with peanuts, caramel and nougat then coated with milk chocolate…”"
+            }
+          ]
+        },
+        {
+          "value": "促銷/在地活動訊息：在台活動與聯名包裝（以 MINGYU 設計特別版等）",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.instagram.com/p/DVr7Z3cD2JA",
+              "snippet": "“參加 #SNICKERSwithMINGYU 抽獎… 送出即可完成報名！”"
+            }
+          ]
+        }
+      ],
+      "customer_praise": [],
+      "customer_complaints": [],
+      "audience_signals": [
+        {
+          "value": "官方社群以「餓的時候」作為主要使用情境，訴求即刻滿足/補充能量",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "“餓的時候，最渴望瞬間的大口滿足？ SNICKERS士力架，給你香濃巧克力包覆著香脆花生的鹹甜好滋味！”"
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "SNICKERS士力架台灣官方 Threads 帳號：@snickerstw",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "“SNICKERS士力架 台灣官方帳號 (@snickerstw)”"
+            }
+          ]
+        },
+        {
+          "value": "Mars 官方品牌/新聞頁（全球品牌描述、活動新聞）",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“SNICKERS”"
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "品牌歷史/定位：SNICKERS 於 1930 年推出；品牌在全球被描述為「world’s best-selling candy bar」",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“then coated with milk chocolate… after its introduction in 1930.”"
+            },
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "“The world’s best-selling candy bar.”"
+            }
+          ]
+        },
+        {
+          "value": "新聞/活動：2024 年發布「Hungry Skies」活動，強調旅行情境下的滿足",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/news-and-stories/press-releases-statements/snickers-hungry-skies-new-campaign",
+              "snippet": "“The new ‘Hungry Skies’ campaign… profiles… passengers trying to navigate…”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M&M’s",
+      "product_details": [
+        {
+          "value": "Milk chocolate candy pieces with a colored sugar shell (described as “mini lentils with their typical colorful sugar coating”)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://en.excaliburshop.com/catalog/item/12603/m-m-39-s-mini-choco-pouch-310-g",
+              "snippet": "“mini lentils with their typical colorful sugar coating”"
+            }
+          ]
+        },
+        {
+          "value": "M&M’s “About Us” page states the brand’s slogan/positioning as “one for all & all for fun” and highlights “open invite to a good time”",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“one for all & all for fun”"
+            },
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“our open invite to a good time remains the same.”"
+            }
+          ]
+        },
+        {
+          "value": "Brand history page says M&M’S Plain Chocolate Candies were introduced in 1941 in Newark, New Jersey",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“M&M'S Plain Chocolate Candies were introduced in 1941.”"
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "variant": null,
+          "size": "283.5g (牛奶283.5g)",
+          "price": "$245",
+          "channel": "PChome (price shown in a search snippet)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+              "snippet": "“[家速配]MMS牛奶糖衣巧克力283.5g. 找相似. 最佳買點. $245”"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "284.9g/283.5g (分享包2包組)",
+          "price": "$459 (shown as a listed/compared price in search snippets)",
+          "channel": "PChome (price shown in a search snippet)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+              "snippet": "“【M&M'S】糖衣巧克力分享包2包組(牛奶283.5g/花生284.9g) 零食/點心. $459.”"
+            }
+          ]
+        },
+        {
+          "variant": null,
+          "size": "283.5g (牛奶樂享包/分享包)",
+          "price": "$179 (momo search snippet)",
+          "channel": "momo (price shown in a search snippet)",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=momo+M%26M%27S+%E7%B6%93%E5%85%B8%E7%B3%96%E8%A1%A3%E5%B7%A7%E5%85%8B%E5%8A%9B%E6%A8%82%E4%BA%AB%E5%8C%85+169",
+              "snippet": "“M&M'S 【M&MS】經典糖衣巧克力樂享包(零食/點心). (18). $179”"
+            }
+          ]
+        }
+      ],
+      "key_attributes": [
+        {
+          "name": "Product format (example listing)",
+          "value": "迷你糖衣巧克力（mini choco pouch / minis）",
+          "evidence": [
+            {
+              "value": "https://en.excaliburshop.com/catalog/item/12603/m-m-39-s-mini-choco-pouch-310-g",
+              "snippet": "“M&M's Mini Choco Pouch 310 g”"
+            }
+          ]
+        },
+        {
+          "name": "Pack size (example Taiwan marketplace listing)",
+          "value": "35g×5入（迷你糖衣巧克力）",
+          "evidence": [
+            {
+              "value": "https://www.etmall.com.tw/i/7208227",
+              "snippet": null
+            }
+          ]
+        }
+      ],
+      "where_sold": {
+        "value": "Taiwan marketplace listings found (ETMall; and other prices shown via search snippets for PChome and momo).",
+        "confidence": "low",
+        "evidence": [
+          {
+            "value": "https://www.etmall.com.tw/i/7208227",
+            "snippet": "“【M&MS】迷你糖衣巧克力 (35g*5入)”"
+          },
+          {
+            "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+            "snippet": "“PChome 24h購物 · 食品 · 進口零食. M&M'S …”"
+          },
+          {
+            "value": "https://www.google.com/search?q=momo+M%26M%27S+%E7%B6%93%E5%85%B8%E7%B3%96%E8%A1%A3%E5%B7%A7%E5%85%8B%E5%8A%9B%E6%A8%82%E4%BA%AB%E5%8C%85+169",
+            "snippet": "“momo購物網 … M&M'S … $179”"
+          }
+        ]
+      },
+      "brand_claims": [
+        {
+          "value": "Brand positioning around fun and togetherness (“one for all & all for fun” / “open invite to a good time”)",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“one for all & all for fun”"
+            },
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“open invite to a good time remains the same.”"
+            }
+          ]
+        },
+        {
+          "value": "Brand history claim: introduction of M&M’S Plain Chocolate Candies in 1941",
+          "confidence": "high",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“M&M'S Plain Chocolate Candies were introduced in 1941.”"
+            }
+          ]
+        }
+      ],
+      "customer_praise": [],
+      "customer_complaints": [],
+      "audience_signals": [
+        {
+          "value": "Taiwan social page post framing the product as for various occasions (e.g., “追劇、上班解饞、分享聚會”)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=M%27M%27S%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%B1%E6%A8%82%E9%83%A8+%E5%8F%B0%E7%81%A3",
+              "snippet": "“不管是追劇、上班解饞還是分享聚會，一包m m巧克力就能滿足所有人的幸福感”"
+            }
+          ]
+        }
+      ],
+      "channels": [
+        {
+          "value": "Taiwan Facebook presence for M&M’s Chocolate Club (shows page name and follower count in search results)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=site%3Afacebook.com+mms_taiwan+M%26M%27S+%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%B1%E6%A8%82%E9%83%A8",
+              "snippet": "“M&M's 巧克力俱樂部, Taipei. 102681 likes”"
+            }
+          ]
+        },
+        {
+          "value": "Taiwan Instagram handle referenced by search snippet (“@mms_taiwan”)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=site%3Afacebook.com+mms_taiwan+M%26M%27S+%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%B1%E6%A8%82%E9%83%A8",
+              "snippet": "“M&M'S TW 官方帳號： https://www.instagram.com/mms_taiwan/ ”"
+            }
+          ]
+        }
+      ],
+      "reputation": [
+        {
+          "value": "Wikipedia page includes a general brand background (global target market; brand ownership; founding date) and notes related issues (e.g., melamine contamination section)",
+          "confidence": "low",
+          "evidence": [
+            {
+              "value": "https://zh.wikipedia.org/zh-cn/M%26M%27s",
+              "snippet": "“目标市场全球 (超过100国)”"
+            },
+            {
+              "value": "https://zh.wikipedia.org/zh-cn/M%26M%27s",
+              "snippet": "“持有者[玛氏食品]”"
+            },
+            {
+              "value": "https://zh.wikipedia.org/zh-cn/M%26M%27s",
+              "snippet": "“2008年，M&M's的产品中曾经检测出[三聚氰胺]”"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

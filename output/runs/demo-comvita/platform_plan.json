@@ -1,0 +1,56 @@
+{
+  "plans": [
+    {
+      "reasoning": "Dengan positioning premium UMF/MGO, kebutuhan utamanya adalah edukasi cepat yang mudah dibandingkan dan dorongan belanja berulang—ini paling efisien dicapai lewat kombinasi Instagram (untuk trust & edukasi) + marketplace (untuk konversi). Budget level mid cukup untuk menjangkau orang tua/pembeli online secara konsisten tanpa menghabiskan terlalu banyak untuk awareness massal.",
+      "budget_level": "mid",
+      "channels": [
+        {
+          "channel_reasoning": "Instagram paling sesuai karena sudah menjadi kanal utama brand di Indonesia dan memuat CTA “Click to shop”, serta kontennya bisa menekankan diferensiasi UMF/MGO dan klaim aman (BPOM & Halal).",
+          "group": "social_media",
+          "channel": "Instagram (akun resmi Comvita Indonesia: @comvita.id)",
+          "format_reasoning": "Reels dan carousel cocok untuk menjelaskan level UMF 5+/10+/15+/20+ dengan visual label yang mudah dipahami orang tua saat scroll.",
+          "content_format": "Reels + carousel (edukasi label UMF/MGO)",
+          "message_reasoning": "Tagline ini langsung menjawab kebutuhan segmen orang tua untuk “pilih level” saat ingin yang sesuai untuk anak.",
+          "message_carried": "UMF-nya Jelas, Pilih Sesuai.",
+          "frequency_reasoning": "Gunakan frekuensi cukup rapat di awal untuk edukasi, lalu pertahankan ritme agar pertimbangan belanja tetap terjaga.",
+          "frequency_range": "3-5 Reels/carousels per minggu selama kampanye (dengan rotasi materi)"
+        },
+        {
+          "channel_reasoning": "Masih di Instagram, tetapi difokuskan ke reassurance & keputusan cepat karena banyak konsumen keluarga memerlukan rasa aman saat belanja online. CTA dan framing “tenang” membantu mengurangi friksi sebelum klik beli.",
+          "group": "social_media",
+          "channel": "Instagram (akun resmi Comvita Indonesia: @comvita.id)",
+          "format_reasoning": "Single-feed/short video dengan visual “UMF level tertera” dan badge trust lebih efektif untuk membawakan pesan konversi.",
+          "content_format": "Feed/short video (badge & label proof)",
+          "message_reasoning": "Tagline ini menggabungkan elemen trust (BPOM & Halal) dengan diferensiasi UMF/MGO yang memang tertera di katalog.",
+          "message_carried": "BPOM & Halal, UMF-nya Tertera.",
+          "frequency_reasoning": "Dibuat lebih terkonsentrasi pada minggu-minggu tertentu (contoh: puncak pertengahan & akhir) agar berfungsi sebagai dorongan keputusan.",
+          "frequency_range": "1-2 konten per minggu dengan fokus reassurance (rotasi)"
+        },
+        {
+          "channel_reasoning": "Kompetitor dan Comvita sendiri terlihat hadir kuat di Tokopedia, sehingga penempatan di marketplace menangkap demand yang sudah niat belanja. Ini juga cocok untuk pembeli yang membandingkan varian berdasarkan label UMF/MGO.",
+          "group": "other",
+          "channel": "Tokopedia (penayangan produk/keyword intent “Comvita honey / Comvita UMF” ke halaman produk)",
+          "format_reasoning": "Format iklan yang mengarah langsung ke halaman produk memaksimalkan penggunaan tagline yang ringkas untuk pemilihan level.",
+          "content_format": "Sponsored product / display ke landing halaman produk per varian UMF",
+          "message_reasoning": "Tagline ini selaras dengan perilaku belanja online: pengguna ingin melihat opsi level bertahap tanpa bingung.",
+          "message_carried": "UMF 5+ Sampai 20+, Ada Pilihannya.",
+          "frequency_reasoning": "Frekuensi marketplace perlu dijaga namun tidak berlebihan; cukup untuk memastikan paparan pada pengguna yang kembali mencari varian.",
+          "frequency_range": "6-10 impressions per minggu per pengguna terpapar (cap berulang) selama kampanye"
+        },
+        {
+          "channel_reasoning": "Untuk produk premium, pengalaman langsung meningkatkan trust pada sistem UMF/MGO yang memang jadi diferensiasi utama Comvita, terutama untuk orang tua yang ingin jawaban jelas.",
+          "group": "real_life_event",
+          "channel": "Kelas/aktivasi “Edukasi Label UMF & Cara Pilih Madu Manuka untuk Keluarga” (pop-up/workshop komunitas kesehatan/parenting di kota besar seperti Jakarta/Surabaya)",
+          "format_reasoning": "Workshop interaktif (demo label + sesi tanya jawab) lebih efektif daripada sekadar sampling karena tagline menuntut pemahaman ‘level’ sebelum beli.",
+          "content_format": "Booth + mini-talk + sesi tanya jawab (kartu panduan UMF/MGO)",
+          "message_reasoning": "Tagline ini paling cocok untuk aktivasi edukasi karena peserta bisa melihat “yang jelas” langsung di label/produk dan terdorong untuk memilih varian.",
+          "message_carried": "Yang Jelas di Label: UMF + MGO.",
+          "frequency_reasoning": "Beberapa titik aktivasi memberi cakupan regional tanpa menyulitkan operasional; ulangi materi supaya konsisten dengan konten IG.",
+          "frequency_range": "1-2 event per bulan (4-6 sesi total) selama 6-8 minggu"
+        }
+      ],
+      "duration_reasoning": "Durasi 6-8 minggu memberi waktu untuk membangun familiarity dengan sistem UMF/MGO (berulang di IG) sambil memaksimalkan momentum belanja di marketplace.",
+      "duration_range": "6-8 weeks"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "profiles": [
+    {
+      "product_name": "KitKat（雀巢奇巧）",
+      "role": "client",
+      "location": {
+        "reasoning": "台灣市場通路與定價明確鎖定：新聞稿列出在台指定通路（7-11、全家、萊爾富、OK；以及全聯、家樂福依品項）並提供台幣建議售價與限時優惠，顯示主要服務台灣零售/便利通路消費者。",
+        "value": "台灣零售與便利商店消費市場（含全聯/家樂福等量販）",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "販售通路 7-11、全家、萊爾富、OK；全聯獨家販售；家樂福獨家販售"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "建議售價：NT$39 / 片、NT$49 / 袋(入)、以及季節限定建議售價 NT$145/182"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "以台幣小額單片/小包為主（如 NT$39/片、NT$49/袋入），季節限定大多數也落在百元內（NT$145、NT$182），屬於一般大眾可負擔的日常零食價位；且有超商促銷（第二件6折），降低購買門檻。",
+        "value": "大眾平價到中價（以個別購買與促銷帶動）",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "建議售價 建議售價：NT$39 / 片… 盒裝：建議售價 NT$49 / 袋(入)"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "經典款超商第二件 6 折"
+          },
+          {
+            "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+            "snippet": "（季節限定）…建議售價 NT$145 / 袋、NT$182 / 袋"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "由於產品以便利商店/量販的常見零食價格帶呈現，且主打多口味、限量與聯名，通常對廣泛收入層皆可作為日常消費選項；資料中未出現明確高端定位或針對特定族群收入門檻的表述。",
+        "value": "主流消費族群（未見明確高/低端排他定位）",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "便利商店多口味、單片可買（NT$39/片）+ 以「巧克力圖鑑」推出多款限量/聯名新品的玩法，通常吸引青少年到年輕族群的口味探索與收藏心態；但輪廓仍未直接由明確年齡數據證明。",
+          "value": "青少年到年輕成人（約15–34歲）",
+          "basis": "inference",
+          "evidence": [
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "呼叫巧克力控…推出最新巧克力圖鑑…收錄多款限量發售新作；經典款超商第二件 6 折"
+            },
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "建議售價 NT$39 / 片（便利通路：7-11、全家、萊爾富、OK）"
+            }
+          ]
+        },
+        {
+          "reasoning": "同時，超商日常甜點/零食屬性也常見於上班族與一般成年人；但本資料未提供「上班族」等明確描述（僅有低置信的社群/通路線索）。",
+          "value": "上班族與一般成年人（約25–44歲）",
+          "basis": "inference",
+          "evidence": [
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "超商通路與限量販售（全台指定通路），符合日常補給零食情境"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "品牌強調巧克力口感「更香濃」並搭配「酥脆威化餅」，對應想要口感滿足、日常想吃甜食的需求。與競品比：KitKat偏「脆威化+巧克力」；Snickers偏「花生/牛軋糖/焦糖的飽足」；因此 KitKat 更像是口感型甜點補足。",
+          "value": "想要即時、好吃的甜點/零食口感滿足（脆+香濃）",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.nestleprofessional.tw/kitkat",
+              "snippet": "巧克力口感更香濃、搭配酥脆威化餅"
+            }
+          ]
+        },
+        {
+          "reasoning": "多款季節限定、區域限定與聯名口味（如 Lotus Biscoff）以及「巧克力圖鑑」收藏/探索機制，顯示目標受眾重視新鮮感與話題性，減少無聊、追求嘗鮮。",
+          "value": "想嘗新口味/限量話題（收藏或分享動機）",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "巧克力圖鑑收錄多款限量發售新作…季節限定版…經典款"
+            },
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "由 KitKat 巧克力與比利時品牌 Lotus Biscoff 合作的聯名口味"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "新聞稿提供限時優惠與第二件6折，且提到即日起於全台指定通路限量販售新品；顯示促銷與限量是主要購買觸發點。",
+          "value": "促銷/限時優惠與新品限量上架",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "即日起於全台指定通路限量販售季節限定新品"
+            },
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "經典款超商第二件 6 折"
+            },
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "限時優惠價 NT$130 / 袋"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "資料顯示品牌使用台灣新聞稿導向並引導至雀巢粉絲專頁（Facebook），也存在社群討論線索（低置信）。因此可推定受眾會在社群平台看到新品/圖鑑活動資訊。與競品比：Snickers 明確使用Threads官方帳號；KitKat相對是新聞稿+粉專導流。",
+          "value": "Facebook粉專/品牌社群＋便利商店/量販通路導購",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20231017_nestle",
+              "snippet": "活動詳情請參考雀巢粉絲專頁( https://zh-tw.facebook.com/NestleTW)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "Snickers（士力架）",
+      "role": "competitor",
+      "location": {
+        "reasoning": "在台電商（PChome、momo）與便利商店通路（官方社群提及7-ELEVEN、全家購買）都有出現，顯示主要服務台灣購物與零售市場。",
+        "value": "台灣電商與便利商店零食市場",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://24h.pchome.com.tw/store/DBAEL3",
+            "snippet": "PChome 24h購物… Snickers 士力架… $409"
+          },
+          {
+            "value": "https://www.momoshop.com.tw/product/11691567",
+            "snippet": "momo購物網… Snickers 士力架… $399"
+          },
+          {
+            "value": "https://24h.pchome.com.tw/store/DBAEL3",
+            "snippet": "（官方社群/在地提及）…在7-ELEVEN點亮你一天的能量"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "提供的在台電商價（例如 $399、$409，為多入/樂享包組合）顯示相對KitKat常見的單片價，Snickers更常以多入/組合包推進（提高每次購買量）。但缺少同尺度單片價格對照。",
+        "value": "中價、偏向多入/組合包購買",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://24h.pchome.com.tw/store/DBAEL3",
+            "snippet": "Snickers士力架… 50g12入 … $409"
+          },
+          {
+            "value": "https://www.momoshop.com.tw/product/11691567",
+            "snippet": "18g*37入(零食/點心). $399"
+          },
+          {
+            "value": "https://www.momoshop.com.tw/product/11954690",
+            "snippet": "18g*37入*2包 … $699"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "以電商多入包價位可見主要仍為大眾零食市場；但資料未顯示針對特定收入階層的明確定位。",
+        "value": "主流消費族群（以零食補給/能量為導向）",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "品牌情境以「餓的時候」立即滿足作為主軸、並以便利購買觸達，常見於青壯年與上班族/學生的即時補給需求；但年齡證據有限。",
+          "value": "青少年到中年（約16–40歲為主）",
+          "basis": "inference",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "「餓的時候，最渴望瞬間的大口滿足？」"
+            },
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "Threads 官方帳號（台灣受眾觸達）"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "產品描述強調花生、焦糖、牛軋糖並包覆牛奶巧克力，品牌口號直接把使用情境連到「餓的時候」與滿足感，對應受眾需要更具飽足/能量補充的零食。",
+          "value": "想要更有飽足感的甜鹹補給（餓時快速滿足）",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.mars.com/our-brands/all-brands",
+              "snippet": "Packed with peanuts, caramel and nougat then coated with milk chocolate…"
+            },
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "「餓的時候，最渴望瞬間的大口滿足？」"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "競品的核心情境是「餓的時候」；另外有在地活動/抽獎等內容可作為短期注意力觸發點，但在台灣定價層面主要仍是便利/電商可得性驅動。",
+          "value": "飢餓/工作或外出間隙需要能量補充",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "「餓的時候…大口滿足？」"
+            },
+            {
+              "value": "https://www.mars.com/news-and-stories/press-releases-statements/snickers-hungry-skies-new-campaign",
+              "snippet": "‘Hungry Skies’ campaign… passengers trying to navigate…"
+            }
+          ]
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "與KitKat不同，Snickers明確有台灣官方Threads帳號內容，且以情境文案觸達受眾；因此推定其目標受眾較常在Threads等社群看到品牌訊息。",
+          "value": "Threads等社群（官方帳號為主要露出）＋電商購物平台",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.threads.com/@snickerstw?hl=zh-tw",
+              "snippet": "SNICKERS士力架台灣官方 Threads 帳號：@snickerstw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_name": "M&M’s",
+      "role": "competitor",
+      "location": {
+        "reasoning": "資料以台灣電商/市場頁面的價格搜尋片段（PChome、momo、ETMall）作為在台銷售訊號，顯示主要面向台灣線上零食購買者（同時也有提及台灣Facebook/Instagram存在）。",
+        "value": "台灣電商零食市場（並透過社群維持品牌露出）",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.etmall.com.tw/i/7208227",
+            "snippet": "【M&MS】迷你糖衣巧克力 (35g*5入)"
+          },
+          {
+            "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+            "snippet": "PChome 24h購物… M&M'S … $245"
+          },
+          {
+            "value": "https://www.google.com/search?q=momo+M%26M%27S+%E7%B6%93%E5%85%B8%E7%B3%96%E8%A1%A3%E5%B7%A7%E5%8A%9B%E6%A8%82%E4%BA%AB%E5%8C%85+169",
+            "snippet": "momo… $179"
+          }
+        ]
+      },
+      "price_tier": {
+        "reasoning": "以分享包/大包裝為主的價格片段（約$179到$459區間），相比KitKat的單片定價更偏向一次購買較大量零食。",
+        "value": "中價、偏分享/大包裝購買",
+        "basis": "profile",
+        "evidence": [
+          {
+            "value": "https://www.google.com/search?q=momo+M%26M%27S+%E7%B6%93%E5%85%B8%E7%B3%96%E8%A1%A3%E5%B7%A7%E5%8A%9B%E6%A8%82%E4%BA%AB%E5%8C%85+169",
+            "snippet": "momo… M&M'S 經典糖衣巧克力樂享包… $179"
+          },
+          {
+            "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+            "snippet": "PChome… $245"
+          },
+          {
+            "value": "https://www.google.com/search?q=PChome+M%26M%27S+283.5g+245",
+            "snippet": "分享包2包組… $459"
+          }
+        ]
+      },
+      "economic_status": {
+        "reasoning": "以大包/分享包價格仍在一般零食可負擔範圍內；但資料缺乏明確收入分層，因此僅能判斷為主流大眾。",
+        "value": "主流消費族群（重視聚會/分享）",
+        "basis": "inference",
+        "evidence": []
+      },
+      "age_groups": [
+        {
+          "reasoning": "品牌訴求「one for all & all for fun」以及社群搜尋片段提到「分享聚會」等情境，通常偏向年輕社交與家庭/朋友聚會使用；但未有精確年齡。",
+          "value": "年輕成人與聚會族群（約18–40歲）",
+          "basis": "inference",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“one for all & all for fun” / “open invite to a good time remains the same.”"
+            },
+            {
+              "value": "https://www.google.com/search?q=M%27M%27S%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%91%E6%A8%82%E9%83%A8+%E5%8F%B0%E7%81%A3",
+              "snippet": "“追劇、上班解饞還是分享聚會…”"
+            }
+          ]
+        }
+      ],
+      "needs_and_pain_points": [
+        {
+          "reasoning": "M&M’s核心產品屬性是「彩色糖衣巧克力小塊」並強調品牌趣味/共享氛圍，對應需求是想要適合多種場合的可分享零食（追劇、工作、聚會）。",
+          "value": "多場合、可分享的趣味甜點（追劇/上班解饞/聚會）",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.mms.com/en-us/explore/about-us",
+              "snippet": "“one for all & all for fun”"
+            },
+            {
+              "value": "https://www.google.com/search?q=M%27M%27S%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%91%E6%A8%82%E9%83%A8+%E5%8F%B0%E7%81%A3",
+              "snippet": "“追劇、上班解饞還是分享聚會…”"
+            }
+          ]
+        }
+      ],
+      "purchase_triggers": [
+        {
+          "reasoning": "分享包/樂享包的包裝導向（大於單人即食）+ 使用情境（聚會、追劇、工作解饞）通常在聚會準備或日常宵夜/追劇前後觸發購買；資料未提供特定促銷機制。",
+          "value": "聚會/追劇/工作間隙等日常情境",
+          "basis": "inference",
+          "evidence": []
+        }
+      ],
+      "media_habits": [
+        {
+          "reasoning": "資料提到台灣Facebook頁面（M&M's 巧克力俱樂部）與Instagram帳號線索，顯示其受眾可能透過社群品牌頁接觸。與KitKat/Snickers相比：KitKat偏粉專與新聞稿；Snickers偏Threads；M&M’s更明確有FB/IG的在地社群存在。",
+          "value": "Facebook與Instagram等社群（品牌在地帳號）＋電商導購",
+          "basis": "profile",
+          "evidence": [
+            {
+              "value": "https://www.google.com/search?q=site%3Afacebook.com+mms_taiwan+M%26M%27S+%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%91%E6%A8%82%E9%83%A8",
+              "snippet": "“M&M's 巧克力俱樂部, Taipei. 102681 likes”"
+            },
+            {
+              "value": "https://www.google.com/search?q=site%3Afacebook.com+mms_taiwan+M%26M%27S+%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%BF%91%E6%A8%82%E9%83%A8",
+              "snippet": "“@mms_taiwan”"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "information_gaps": [
+    "每個品牌在台灣的明確年齡/性別/所得分布（本資料以通路與價格、社群語境推定為主）",
+    "KitKat/競品在台主要通路的完整價格帶（同一SKU尺度對照不足，會影響精準定位：例如單片/單條是否同樣存在）",
+    "客訴/好評的量化來源（目前僅有KitKat低置信正向討論片段，競品幾乎無）",
+    "M&M’s在台的明確便利商店/量販通路佈局（目前證據多集中在電商與社群）"
+  ]
+}
